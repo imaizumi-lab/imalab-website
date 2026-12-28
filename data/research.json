@@ -151,27 +151,6 @@
     "resources": [
       {
         "title": {
-          "ja": "深層学習と非滑らかさ",
-          "en": "Deep Neural Networks Learn Non-Smooth Functions Effectively"
-        },
-        "url": "https://arxiv.org/abs/1802.04474"
-      },
-      {
-        "title": {
-          "ja": "深層学習と固有次元",
-          "en": "Adaptive Approximation and Generalization of Deep Neural Network with Intrinsic Dimensionality"
-        },
-        "url": "https://arxiv.org/abs/1907.02177"
-      },
-      {
-        "title": {
-          "ja": "汎化誤差と不変性",
-          "en": "Improved Generalization Bounds of Group Invariant / Equivariant Deep Networks via Quotient Feature Spaces"
-        },
-        "url": "https://arxiv.org/abs/1910.06552"
-      },
-      {
-        "title": {
           "ja": "朝日新聞GLOBE+記事",
           "en": "Interview in Asahi Shimbun GLOBE+"
         },
@@ -341,15 +320,7 @@
         }
       }
     ],
-    "resources": [
-      {
-        "title": {
-          "ja": "Wasserstein距離の統計的推論",
-          "en": "Hypothesis Test and Confidence Analysis With Wasserstein Distance on General Dimension"
-        },
-        "url": "https://arxiv.org/abs/1910.07773"
-      }
-    ],
+    "resources": [],
     "illustration": {
       "file": "research/mathematical-statistics.webp",
       "width": 1080,
@@ -509,29 +480,7 @@
         }
       }
     ],
-    "resources": [
-      {
-        "title": {
-          "ja": "関数データと作用素推定",
-          "en": "PCA-based Estimation for Functional Linear Regression with Functional Responses"
-        },
-        "url": "https://arxiv.org/abs/1609.00286"
-      },
-      {
-        "title": {
-          "ja": "高次テンソルの特殊分解と補完",
-          "en": "On Tensor Train Rank Minimization: Statistical Efficiency and Scalable Algorithm"
-        },
-        "url": "https://arxiv.org/abs/1708.00132"
-      },
-      {
-        "title": {
-          "ja": "グラフ極限と密度関数推定",
-          "en": "Statistically Efficient Estimation for Non-Smooth Probability Densities"
-        },
-        "url": "https://proceedings.mlr.press/v84/imaizumi18a.html"
-      }
-    ],
+    "resources": [],
     "illustration": {
       "file": "research/non-euclidean-data.webp",
       "width": 1080,
