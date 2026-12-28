@@ -232,11 +232,11 @@ def research(l):
         aliases=''.join(f'<span class="research-legacy-anchor" id="{e(a)}" aria-hidden="true"></span>' for a in x['legacy_anchors'])
         paragraphs=''.join(f'<p>{t(v,l)}</p>' for v in x['paragraphs'])
         papers=''.join(research_paper(v,l) for v in x['papers'])
-        paper_label=pick(l,f'代表論文（{len(x["papers"])}件）',f'Selected papers ({len(x["papers"])})')
+        paper_label=pick(l,'代表論文','Selected papers')
         art_info=x['illustration']
         art_src=e(base(l,p)+'assets/'+art_info['file'])
         previous=links(x['resources'],l,'title')
-        resources=(f'<details class="details research-resources"><summary>{pick(l,"これまでの関連論文・資料","Earlier papers and resources")}</summary><div class="details-body">{previous}</div></details>' if previous else '')
+        resources=(f'<details class="details research-resources"><summary>{pick(l,"関連資料","Related resources")}</summary><div class="details-body">{previous}</div></details>' if previous else '')
         areas.append(f'''<section class="panel section-anchor research-area" id="{slug}" aria-labelledby="{slug}-title">
           {aliases}
           <div class="research-area-intro">
@@ -263,10 +263,14 @@ def person(x,l):
     monogram=''.join(w[0] for w in name.split()[:2]) if ' ' in name else name[:1]
     # Monogram, not a portrait; no generated photos of real researchers.
     return f'<article class="person"><div class="avatar" aria-hidden="true">{e(monogram)}</div><div><h3>{nameblock}</h3><p>{role}</p></div></article>'
+def alumnus(x,l):
+    name=x['name']
+    nameblock=ext(x['url'],name) if x.get('url') else e(name)
+    return f'<article class="person"><div class="avatar" aria-hidden="true">{e(name[:1])}</div><div><h3>{nameblock}</h3><p>{t(x["detail"],l)}</p></div></article>'
 def people(l):
     p='people'
     groups=''.join(f'<section class="people-group"><h2>{t(g["group"],l)}</h2><div class="people-grid">'+''.join(person(x,l) for x in g['members'])+'</div></section>' for g in LAB['people'])
-    alumni=''.join(f'<article class="person"><div class="avatar" aria-hidden="true">{e(x["name"][:1])}</div><div><h3>{e(x["name"])}</h3><p>{t(x["detail"],l)}</p></div></article>' for x in ACT['alumni'])
+    alumni=''.join(alumnus(x,l) for x in ACT['alumni'])
     note=pick(l,'所属・役職は現サイトに掲載されていた情報です。','Affiliations and roles are as listed in the original lab website. Japanese name spellings are retained.')
     return page_intro(l,p)+f'<div class="wrap content"><p class="notice">{note}</p>{groups}<section class="people-group"><h2>{pick(l,"アラムナイ（博士・研究員・教員）","Alumni · PhD, researchers and faculty")}</h2><div class="people-grid">{alumni}</div></section></div>'
 def pub_card(x,l):
