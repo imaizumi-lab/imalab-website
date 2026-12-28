@@ -1,0 +1,640 @@
+{
+  "theses": [
+    {
+      "year": 2025,
+      "name": "西山颯大",
+      "degree": {
+        "ja": "修士",
+        "en": "Master's"
+      },
+      "title": "ニューラルネットワークの訓練ダイナミクスの動的平均場理論"
+    },
+    {
+      "year": 2025,
+      "name": "今井翔太",
+      "degree": {
+        "ja": "修士",
+        "en": "Master's"
+      },
+      "title": "特徴学習レジームにおける確率的勾配降下法を用いた2層ニューラルネットワークの反学習メカニズム"
+    },
+    {
+      "year": 2024,
+      "name": "岡野遼",
+      "degree": {
+        "ja": "博士",
+        "en": "Doctoral"
+      },
+      "title": "統計的最適輸送と分布値データ解析への応用"
+    },
+    {
+      "year": 2024,
+      "name": "若山智哉",
+      "degree": {
+        "ja": "博士",
+        "en": "Doctoral"
+      },
+      "title": "高次元データのためのノンパラメトリックベイズ統計"
+    },
+    {
+      "year": 2024,
+      "name": "杉本実優",
+      "degree": {
+        "ja": "修士",
+        "en": "Master's"
+      },
+      "title": "ニューラル作用素を用いた関数分布間の最適輸送写像推定"
+    },
+    {
+      "year": 2024,
+      "name": "竹下直樹",
+      "degree": {
+        "ja": "修士",
+        "en": "Master's"
+      },
+      "title": "Transformerを用いた入れ替え不変な多項式の近似"
+    },
+    {
+      "year": 2024,
+      "name": "松下謙太郎",
+      "degree": {
+        "ja": "修士",
+        "en": "Master's"
+      },
+      "title": "不完全直交下の複数ランクランダムテンソルの解析"
+    },
+    {
+      "year": 2024,
+      "name": "陳柏源",
+      "degree": {
+        "ja": "学部",
+        "en": "Undergraduate"
+      },
+      "title": "トランスフォーマーによる非定常環境での学習"
+    },
+    {
+      "year": 2024,
+      "name": "中村実理",
+      "degree": {
+        "ja": "学部",
+        "en": "Undergraduate"
+      },
+      "title": "トランスフォーマーによる局所的な関数の滑らかさと固有次元に適応的なカーネル回帰"
+    },
+    {
+      "year": 2023,
+      "name": "澤谷一磨",
+      "degree": {
+        "ja": "修士",
+        "en": "Master's"
+      },
+      "title": "改良観測補正による高次元シングルインデックスモデルの統計的推論"
+    },
+    {
+      "year": 2023,
+      "name": "佐藤佑真",
+      "degree": {
+        "ja": "修士",
+        "en": "Master's"
+      },
+      "title": "Supノルムを用いたTransformerの普遍近似定理"
+    },
+    {
+      "year": 2023,
+      "name": "石川慧",
+      "degree": {
+        "ja": "修士",
+        "en": "Master's"
+      },
+      "title": "球面同相Wasserstein距離：点群データへの応用"
+    },
+    {
+      "year": 2023,
+      "name": "作田力輝",
+      "degree": {
+        "ja": "学部",
+        "en": "Undergraduate"
+      },
+      "title": "アテンション機構を備えたニューラルネットワーク分類器の良性過適合の考察"
+    },
+    {
+      "year": 2023,
+      "name": "劉泰然",
+      "degree": {
+        "ja": "学部",
+        "en": "Undergraduate"
+      },
+      "title": "インコンテキスト学習におけるトランスフォーマーによる二次勾配法アルゴリズムの学習"
+    },
+    {
+      "year": 2022,
+      "name": "西澤涉",
+      "degree": {
+        "ja": "修士",
+        "en": "Master's"
+      },
+      "title": "有限幅ニューラルタンジェントカーネルの動力学"
+    },
+    {
+      "year": 2022,
+      "name": "杉本実優",
+      "degree": {
+        "ja": "学部",
+        "en": "Undergraduate"
+      },
+      "title": "Augmented Sliced Wasserstein 距離の射影次元の多次元化"
+    },
+    {
+      "year": 2021,
+      "name": "岡野遼",
+      "degree": {
+        "ja": "修士",
+        "en": "Master's"
+      },
+      "title": "有限空間上の射影ワッサースタイン距離の推論"
+    },
+    {
+      "year": 2021,
+      "name": "岡嶋航太",
+      "degree": {
+        "ja": "学部",
+        "en": "Undergraduate"
+      },
+      "title": "AlphaFoldの機械学習モデルの解釈"
+    },
+    {
+      "year": 2020,
+      "name": "麻生豊大",
+      "degree": {
+        "ja": "学部",
+        "en": "Undergraduate"
+      },
+      "title": "二重降下が起こる深層ニューラルネットワークについて"
+    },
+    {
+      "year": 2020,
+      "name": "高崎弾",
+      "degree": {
+        "ja": "学部",
+        "en": "Undergraduate"
+      },
+      "title": "ニューラルネットワークを用いた災害時の避難経路の推定"
+    }
+  ],
+  "awards": [
+    {
+      "year": 2026,
+      "name": "牟田篤兄",
+      "detail": {
+        "ja": "（博士）理研サマーセミナー ポスター賞",
+        "en": "(Doctoral student) Poster Award, RIKEN Summer Seminar"
+      }
+    },
+    {
+      "year": 2026,
+      "name": "西山颯大",
+      "detail": {
+        "ja": "（博士）日本物理学会 学生優秀発表賞",
+        "en": "(Doctoral student) Outstanding Student Presentation Award, Physical Society of Japan"
+      }
+    },
+    {
+      "year": 2025,
+      "name": "西山颯大",
+      "detail": {
+        "ja": "（修士）相関基礎科学系 論文特別賞",
+        "en": "(Master's student) Special Thesis Award, Basic Science"
+      }
+    },
+    {
+      "year": 2025,
+      "name": "酒井真菜",
+      "detail": {
+        "ja": "（博士）理化学研究所 理研桜舞賞",
+        "en": "(Doctoral student) RIKEN award (桜舞賞)"
+      }
+    },
+    {
+      "year": 2025,
+      "name": "葛本大志",
+      "detail": {
+        "ja": "（修士）日本統計学会春季集会 優秀学生発表賞",
+        "en": "(Master's student) Outstanding Student Presentation Award, Japan Statistical Society Spring Meeting"
+      }
+    },
+    {
+      "year": 2025,
+      "name": "仲北祥悟",
+      "detail": {
+        "ja": "（特任講師）船井研究奨励賞",
+        "en": "(Project Lecturer) Funai Research Encouragement Award"
+      }
+    },
+    {
+      "year": 2025,
+      "name": "澤谷一磨",
+      "detail": {
+        "ja": "（博士）関西計量経済学研究会 最優秀報告賞",
+        "en": "(Doctoral student) Best Presentation Award, Kansai Econometrics Research Meeting"
+      }
+    },
+    {
+      "year": 2025,
+      "name": "澤谷一磨",
+      "detail": {
+        "ja": "（博士）日本統計学会 ISI東京大会記念奨励賞",
+        "en": "(Doctoral student) ISI Tokyo Conference Memorial Encouragement Award, Japan Statistical Society"
+      }
+    },
+    {
+      "year": 2025,
+      "name": "仲北祥悟",
+      "detail": {
+        "ja": "（特任講師）日本統計学会 小川研究奨励賞",
+        "en": "(Project Lecturer) Ogawa Research Encouragement Award, Japan Statistical Society"
+      }
+    },
+    {
+      "year": 2024,
+      "name": "岡野遼",
+      "detail": {
+        "ja": "（修士）東京大学経済学研究科修了生（博士）総代",
+        "en": "(Master's student, as listed) Graduate School of Economics, University of Tokyo — doctoral graduates' representative"
+      }
+    },
+    {
+      "year": 2024,
+      "name": "若山智哉",
+      "detail": {
+        "ja": "（修士）東京大学経済学研究科修了生（博士）副代表",
+        "en": "(Master's student, as listed) Graduate School of Economics, University of Tokyo — doctoral graduates' deputy representative"
+      }
+    },
+    {
+      "year": 2024,
+      "name": "陳柏源",
+      "detail": {
+        "ja": "（学部）統合自然科学科 学科長賞・卒業生総代",
+        "en": "(Undergraduate) Department Head's Award and graduates' representative, Integrated Sciences"
+      }
+    },
+    {
+      "year": 2024,
+      "name": "大田浩史",
+      "detail": {
+        "ja": "（特任研究員）日本統計学会春季集会 優秀発表賞",
+        "en": "(Project Researcher) Outstanding Presentation Award, Japan Statistical Society Spring Meeting"
+      }
+    },
+    {
+      "year": 2024,
+      "name": "仲北祥悟",
+      "detail": {
+        "ja": "（特任助教）IBIS2024優秀プレゼンテーション賞",
+        "en": "(Project Assistant Professor) IBIS 2024 Outstanding Presentation Award"
+      }
+    },
+    {
+      "year": 2023,
+      "name": "澤谷一磨",
+      "detail": {
+        "ja": "（修士）統計関連学会連合大会 最優秀報告賞",
+        "en": "(Master's student) Best Presentation Award, Joint Statistical Meeting"
+      }
+    },
+    {
+      "year": 2023,
+      "name": "若山智哉",
+      "detail": {
+        "ja": "（修士）日本統計学会 ISI東京大会記念奨励賞",
+        "en": "(Master's student) ISI Tokyo Conference Memorial Encouragement Award, Japan Statistical Society"
+      }
+    },
+    {
+      "year": 2022,
+      "name": "杉本実優",
+      "detail": {
+        "ja": "（学部）統合自然科学科 学科長賞・卒業生総代",
+        "en": "(Undergraduate) Department Head's Award and graduates' representative, Integrated Sciences"
+      }
+    },
+    {
+      "year": 2022,
+      "name": "澤谷一磨",
+      "detail": {
+        "ja": "（修士）関西計量経済学研究会 優秀報告賞",
+        "en": "(Master's student) Outstanding Presentation Award, Kansai Econometrics Research Meeting"
+      }
+    },
+    {
+      "year": 2022,
+      "name": "津田俊樹",
+      "detail": {
+        "ja": "（RA）統計関連学会連合大会 最優秀報告賞",
+        "en": "(Research Assistant) Best Presentation Award, Joint Statistical Meeting"
+      }
+    },
+    {
+      "year": 2021,
+      "name": "岡野遼",
+      "detail": {
+        "ja": "（修士）東京大学経済学研究科修了生（修士）総代",
+        "en": "(Master's student) Graduate School of Economics, University of Tokyo — master's graduates' representative"
+      }
+    },
+    {
+      "year": 2021,
+      "name": "岡野遼",
+      "detail": {
+        "ja": "（修士）統計関連学会連合大会 最優秀報告賞",
+        "en": "(Master's student) Best Presentation Award, Joint Statistical Meeting"
+      }
+    },
+    {
+      "year": 2021,
+      "name": "若山智哉",
+      "detail": {
+        "ja": "（修士）統計関連学会連合大会 優秀報告賞",
+        "en": "(Master's student) Outstanding Presentation Award, Joint Statistical Meeting"
+      }
+    },
+    {
+      "year": 2021,
+      "name": "仲北祥悟",
+      "detail": {
+        "ja": "（特任助教）日本統計学会 ISI東京大会記念奨励賞",
+        "en": "(Project Assistant Professor) ISI Tokyo Conference Memorial Encouragement Award, Japan Statistical Society"
+      }
+    }
+  ],
+  "alumni": [
+    {
+      "name": "Hanna Tseran",
+      "detail": {
+        "ja": "〜2026年度理研特別研究員 → AI Research Scientist @ Becoming",
+        "en": "RIKEN Special Postdoctoral Researcher (through FY2026) → AI Research Scientist @ Becoming"
+      }
+    },
+    {
+      "name": "仲北祥悟",
+      "detail": {
+        "ja": "〜2025年度特任講師 → 大阪大学基礎工学研究科 講師",
+        "en": "Project Lecturer (through FY2025) → Lecturer, Graduate School of Engineering Science, Osaka University"
+      }
+    },
+    {
+      "name": "若山智哉",
+      "detail": {
+        "ja": "2024年度博士 → 理化学研究所AIPセンター 特別研究員",
+        "en": "PhD, FY2024 → Postdoctoral Researcher, RIKEN AIP"
+      }
+    },
+    {
+      "name": "岡野遼",
+      "detail": {
+        "ja": "2024年度博士 → 一橋大学 特任研究員（学振PD）",
+        "en": "PhD, FY2024 → Project Researcher (JSPS PD), Hitotsubashi University"
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2022-03",
+      "title": {
+        "ja": "ワッサースタイン距離に関する論文を公開",
+        "en": "A paper on Wasserstein distance was released"
+      }
+    },
+    {
+      "date": "2022-03",
+      "title": {
+        "ja": "因果推論に関する論文を公開",
+        "en": "A paper on causal inference was released"
+      }
+    },
+    {
+      "date": "2022-03",
+      "title": {
+        "ja": "密度比推定に関する論文を公開",
+        "en": "A paper on density ratio estimation was released"
+      }
+    },
+    {
+      "date": "2022-02",
+      "title": {
+        "ja": "深層学習の論文がJMLRに採択",
+        "en": "A paper on deep learning was accepted by JMLR"
+      }
+    },
+    {
+      "date": "2022-02",
+      "title": {
+        "ja": "ワッサースタイン距離と高次元ガウス近似の論文がNeCoに採択",
+        "en": "A paper on Wasserstein distance and high-dimensional Gaussian approximation was accepted by NeCo"
+      }
+    },
+    {
+      "date": "2022-01",
+      "title": {
+        "ja": "因果推論の論文がICLRに採択",
+        "en": "A paper on causal inference was accepted at ICLR"
+      }
+    },
+    {
+      "date": "2022-01",
+      "title": {
+        "ja": "深層学習に関する論文を公開",
+        "en": "A paper on deep learning was released"
+      }
+    },
+    {
+      "date": "2022-01",
+      "title": {
+        "ja": "多腕バンディット問題の論文を公開",
+        "en": "A paper on the multi-armed bandit problem was released"
+      }
+    },
+    {
+      "date": "2021-12",
+      "title": {
+        "ja": "CMStatistics 2021で研究発表",
+        "en": "Research was presented at CMStatistics 2021"
+      }
+    },
+    {
+      "date": "2021-12",
+      "title": {
+        "ja": "創発的研究に関する記者会見を実施",
+        "en": "A press conference on FOREST research was held"
+      }
+    },
+    {
+      "date": "2021-12",
+      "title": {
+        "ja": "加藤さん（D1）がNeurIPS 2021で研究発表",
+        "en": "Kato (D1) presented research at NeurIPS 2021"
+      }
+    },
+    {
+      "date": "2021-12",
+      "title": {
+        "ja": "可逆関数推定に関する論文を公開",
+        "en": "A paper on invertible function estimation was released"
+      }
+    },
+    {
+      "date": "2021-11",
+      "title": {
+        "ja": "創発的研究支援に採択",
+        "en": "Selected for FOREST research funding"
+      }
+    },
+    {
+      "date": "2021-11",
+      "title": {
+        "ja": "西澤さん（M1）と共同研究者がIBIS 2021で発表",
+        "en": "Nishizawa (M1) and collaborators presented at IBIS 2021"
+      }
+    },
+    {
+      "date": "2021-11",
+      "title": {
+        "ja": "深層学習に関する論文を公開",
+        "en": "A paper on deep learning was released"
+      }
+    },
+    {
+      "date": "2021-10",
+      "title": {
+        "ja": "主たる共同研究者として参加するCRESTが採択",
+        "en": "A CREST project involving the lab as a principal collaborator was selected"
+      }
+    },
+    {
+      "date": "2021-10",
+      "title": {
+        "ja": "仲北特任助教が科研費スタート支援に採択",
+        "en": "Project Assistant Professor Nakakita received KAKENHI Research Activity Start-up funding"
+      }
+    },
+    {
+      "date": "2021-10",
+      "title": {
+        "ja": "学生2名が新たに加入",
+        "en": "Two new students joined the lab"
+      }
+    },
+    {
+      "date": "2021-09",
+      "title": {
+        "ja": "統計関連学会連合大会で岡野さん（M2）が最優秀報告賞、若山さん（RA）が優秀報告賞を受賞",
+        "en": "Okano (M2) and Wakayama (RA) received Best and Outstanding Presentation Awards, respectively, at the Joint Statistical Meeting"
+      }
+    },
+    {
+      "date": "2021-09",
+      "title": {
+        "ja": "岡野さん（M2）と若山さん（RA）が統計関連学会連合大会で発表",
+        "en": "Okano (M2) and Wakayama (RA) presented at the Joint Statistical Meeting"
+      }
+    },
+    {
+      "date": "2021-09",
+      "title": {
+        "ja": "仲北特任助教が日本統計学会の賞を受賞",
+        "en": "Project Assistant Professor Nakakita received an award from the Japan Statistical Society"
+      }
+    },
+    {
+      "date": "2021-08",
+      "title": {
+        "ja": "軌跡データの論文がACM SIGSPATIALに採択",
+        "en": "A paper on trajectory data was accepted at ACM SIGSPATIAL"
+      }
+    },
+    {
+      "date": "2021-07",
+      "title": {
+        "ja": "今泉准教授が東北大学の賞を受賞",
+        "en": "Associate Professor Imaizumi received an award from Tohoku University"
+      }
+    },
+    {
+      "date": "2021-07",
+      "title": {
+        "ja": "学生2名が新たに加入",
+        "en": "Two new students joined the lab"
+      }
+    },
+    {
+      "date": "2021-06",
+      "title": {
+        "ja": "今泉准教授が日本統計学会の賞を受賞",
+        "en": "Associate Professor Imaizumi received an award from the Japan Statistical Society"
+      }
+    },
+    {
+      "date": "2021-06",
+      "title": {
+        "ja": "モーメント条件に関する論文を公開",
+        "en": "A paper on moment conditions was released"
+      }
+    },
+    {
+      "date": "2021-05",
+      "title": {
+        "ja": "深層学習の論文がUAIに採択",
+        "en": "A paper on deep learning was accepted at UAI"
+      }
+    },
+    {
+      "date": "2021-04",
+      "title": {
+        "ja": "関数データに関する論文を公開",
+        "en": "A paper on functional data was released"
+      }
+    },
+    {
+      "date": "2021-04",
+      "title": {
+        "ja": "教員1名と学生2名が新たに加入",
+        "en": "One faculty member and two students joined the lab"
+      }
+    },
+    {
+      "date": "2021-04",
+      "title": {
+        "ja": "深層学習に関する書籍の刊行を発表",
+        "en": "Publication of a book on deep learning was announced"
+      }
+    },
+    {
+      "date": "2021-03",
+      "title": {
+        "ja": "深層学習の論文についてプレスリリースを公開",
+        "en": "A press release on a deep learning paper was issued"
+      }
+    },
+    {
+      "date": "2021-03",
+      "title": {
+        "ja": "学部4年生2名が卒業",
+        "en": "Two fourth-year undergraduate students graduated"
+      }
+    },
+    {
+      "date": "2021-03",
+      "title": {
+        "ja": "機械学習の国際研究集会FIMI 2021を開催",
+        "en": "The international machine learning workshop FIMI 2021 was held"
+      }
+    },
+    {
+      "date": "2021-03",
+      "title": {
+        "ja": "深層学習に関する論文を公開",
+        "en": "A paper on deep learning was released"
+      }
+    }
+  ]
+}

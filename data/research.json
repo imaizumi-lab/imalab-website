@@ -1,0 +1,545 @@
+[
+  {
+    "id": "ai-theory",
+    "legacy_anchors": [
+      "deep-learning",
+      "physics",
+      "detail-deep-learning"
+    ],
+    "title": {
+      "ja": "人工知能の数理・物理",
+      "en": "Mathematics and Physics of Artificial Intelligence"
+    },
+    "summary": {
+      "ja": "ニューラルネットワークは学習で何を獲得し、推論でどう情報を処理するのか。力学系・確率論・統計物理学を用いて、その仕組みを研究します。",
+      "en": "How do neural networks acquire features during training and process information during inference? We use dynamical systems, probability, and statistical physics to study these mechanisms."
+    },
+    "paragraphs": [
+      {
+        "ja": "人工知能の学習と推論を、異なる二つの力学過程として捉えます。学習時にはパラメータが変化し、データの特徴を捉える表現が形成されます。一方、推論時にはパラメータを固定したまま、入力の表現がTransformerの層を通るごとに変化します。こうした過程を力学系として記述し、確率論や統計物理学の方法で解析します。",
+        "en": "We view training and inference as two distinct dynamical processes. During training, network parameters evolve and the model learns representations that capture features of the data. During inference, the parameters are fixed, while the input representation changes from layer to layer in a Transformer. We describe these processes as dynamical systems and analyze them using probability and statistical physics."
+      },
+      {
+        "ja": "たとえば、動的平均場理論を用いて、高次元の学習過程をより扱いやすい有効過程で記述します。また、Transformerの文脈内学習を題材に、注意機構が層を通じてどう情報を伝え、モデルが入力例から新しい課題にどう適応するかを調べます。こうした仕組みの理解を、推定や予測の精度を説明する理論につなげます。",
+        "en": "For example, we use dynamical mean-field theory to describe high-dimensional training dynamics through a more tractable effective process. In studying in-context learning, we ask how attention propagates information across layers and how this lets Transformers adapt to new tasks from examples in the input. We use these mechanisms to explain the accuracy of estimation and prediction."
+      }
+    ],
+    "papers": [
+      {
+        "title": "Training-Induced Escape from Token Clustering in a Mean-Field Formulation of Transformers",
+        "authors": "Noboru Isobe, Daisuke Inoue, Masaaki Imaizumi",
+        "year": 2026,
+        "status": {
+          "ja": "NeurIPS 採択",
+          "en": "Accepted at NeurIPS"
+        },
+        "url": "https://arxiv.org/abs/2605.07772",
+        "description": {
+          "ja": "平均場モデルで、学習によって、推論時に集中したトークン表現が後段の層で集中状態から離れうることを示します。",
+          "en": "In a mean-field model, training can cause token representations that initially cluster during inference to leave the clustered regime near the final layers."
+        }
+      },
+      {
+        "title": "Precise Dynamics of Diagonal Linear Networks: A Unifying Analysis by Dynamical Mean-Field Theory",
+        "authors": "Sota Nishiyama, Masaaki Imaizumi",
+        "year": 2026,
+        "status": {
+          "ja": "AISTATS",
+          "en": "AISTATS"
+        },
+        "url": "https://proceedings.mlr.press/v300/nishiyama26a.html",
+        "description": {
+          "ja": "対角線形ネットワークの学習過程を、動的平均場理論によって低次元の有効過程で記述します。",
+          "en": "Dynamical mean-field theory yields a low-dimensional effective process for the training dynamics of diagonal linear networks."
+        }
+      },
+      {
+        "title": "Softmax Transformers Adaptively Learn Heterogeneous Functions in In-Context Nonparametric Regression",
+        "authors": "Thomas Anato, Mana Sakai, Masaaki Imaizumi",
+        "year": 2026,
+        "status": {
+          "ja": "arXiv プレプリント",
+          "en": "arXiv preprint"
+        },
+        "url": "https://arxiv.org/abs/2612.17155",
+        "description": {
+          "ja": "入力によって滑らかさの異なる関数を、softmax Transformerが文脈内で適応的に推定できることを示します。",
+          "en": "Softmax Transformers can adapt in context to functions whose smoothness varies across the input domain."
+        }
+      },
+      {
+        "title": "Fast Learning Rate Transfer in Shallow Linear Networks at Growing Training Horizons",
+        "authors": "Mana Sakai, Masaaki Imaizumi",
+        "year": 2027,
+        "url": "https://arxiv.org/abs/2609.35029",
+        "status": {
+          "ja": "ICLR 2027 採択",
+          "en": "ICLR 2027 (accepted)"
+        }
+      },
+      {
+        "title": "Spectrum-Adaptive Generalization Bounds for Trained Deep Transformers",
+        "authors": "Mana Sakai, Masaaki Imaizumi",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2605.07297",
+        "status": {
+          "ja": "NeurIPS 2026 採択",
+          "en": "NeurIPS 2026 (accepted)"
+        }
+      },
+      {
+        "title": "Optimal In-Context Learning of Autoregressive Processes under Heterogeneous Second-Order Moments of the Prompts",
+        "authors": "Hanna Tseran, Masaaki Imaizumi",
+        "year": 2026,
+        "url": "https://openreview.net/forum?id=OEIZ6QQAsu",
+        "status": {
+          "ja": "NeurIPS 2026 採択",
+          "en": "NeurIPS 2026 (accepted)"
+        }
+      },
+      {
+        "title": "Dichotomy of Feature Learning and Unlearning: Fast-Slow Analysis on Neural Networks with Stochastic Gradient Descent",
+        "authors": "Shota Imai, Sota Nishiyama, Masaaki Imaizumi",
+        "year": 2026,
+        "url": "https://proceedings.mlr.press/v306/imai26a.html",
+        "status": {
+          "ja": "ICML 2026, PMLR 306, 49670–49702",
+          "en": "ICML 2026, PMLR 306, 49670–49702"
+        }
+      },
+      {
+        "title": "Why Mean Pooling Works: Quantifying Second-Order Collapse in Text Embeddings",
+        "authors": "Tomomasa Hara, Hiroto Kurita, Masaaki Imaizumi, Kentaro Inui, Sho Yokoi",
+        "year": 2026,
+        "url": "https://aclanthology.org/2026.acl-long.2183/",
+        "status": {
+          "ja": "ACL 2026 (Long Papers), 47180–47201",
+          "en": "ACL 2026 (Long Papers), 47180–47201"
+        }
+      },
+      {
+        "title": "Infinite-Width Limit of a Single Attention Layer: Analysis via Tensor Programs",
+        "authors": "Mana Sakai, Ryo Karakida, Masaaki Imaizumi",
+        "year": 2025,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/33201f38001dd381aba2c462051449ba-Abstract-Conference.html",
+        "status": {
+          "ja": "NeurIPS 2025",
+          "en": "NeurIPS 2025"
+        }
+      },
+      {
+        "title": "Optimal Dynamic Regret by Transformers for Non-Stationary Reinforcement Learning",
+        "authors": "Baiyuan Chen, Shinji Ito, Masaaki Imaizumi",
+        "year": 2025,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/25c592c5ae46736181075d3f3730709e-Abstract-Conference.html",
+        "status": {
+          "ja": "NeurIPS 2025",
+          "en": "NeurIPS 2025"
+        }
+      },
+      {
+        "title": "Adaptive Approximation and Generalization of Deep Neural Network with Intrinsic Dimensionality",
+        "authors": "Ryumei Nakada, Masaaki Imaizumi",
+        "year": 2020,
+        "url": "https://jmlr.org/papers/v21/20-002.html",
+        "status": {
+          "ja": "Journal of Machine Learning Research 21(174), 1–38",
+          "en": "Journal of Machine Learning Research 21(174), 1–38"
+        }
+      }
+    ],
+    "resources": [
+      {
+        "title": {
+          "ja": "深層学習と非滑らかさ",
+          "en": "Deep Neural Networks Learn Non-Smooth Functions Effectively"
+        },
+        "url": "https://arxiv.org/abs/1802.04474"
+      },
+      {
+        "title": {
+          "ja": "深層学習と固有次元",
+          "en": "Adaptive Approximation and Generalization of Deep Neural Network with Intrinsic Dimensionality"
+        },
+        "url": "https://arxiv.org/abs/1907.02177"
+      },
+      {
+        "title": {
+          "ja": "汎化誤差と不変性",
+          "en": "Improved Generalization Bounds of Group Invariant / Equivariant Deep Networks via Quotient Feature Spaces"
+        },
+        "url": "https://arxiv.org/abs/1910.06552"
+      },
+      {
+        "title": {
+          "ja": "朝日新聞GLOBE+記事",
+          "en": "Interview in Asahi Shimbun GLOBE+"
+        },
+        "url": "https://globe.asahi.com/article/12872410"
+      },
+      {
+        "title": {
+          "ja": "IBIS2019 講演スライド",
+          "en": "IBIS 2019 lecture slides"
+        },
+        "url": "https://ibisml.org/ibis2019/files/2019/11/slide_imaizumi.pdf"
+      },
+      {
+        "title": {
+          "ja": "ISM75周年 講演スライド",
+          "en": "ISM 75th anniversary lecture slides"
+        },
+        "url": "https://drive.google.com/file/d/1bNN6VjsgdpJAqxvZ4EKAPpMGq9wfjHqf/view"
+      }
+    ],
+    "illustration": {
+      "file": "research/ai-theory.webp",
+      "width": 1080,
+      "height": 720,
+      "alt": {
+        "ja": "複数の層を通る光の軌跡で、ニューラルネットワークの情報伝播を表した概念図。",
+        "en": "Luminous paths pass through a series of layers, illustrating information propagation in a neural network."
+      }
+    }
+  },
+  {
+    "id": "mathematical-statistics",
+    "legacy_anchors": [
+      "high-dimensional",
+      "causal-inference",
+      "detail-gaussian-approximation"
+    ],
+    "title": {
+      "ja": "AI時代の統計学",
+      "en": "Statistics in the Age of AI"
+    },
+    "summary": {
+      "ja": "AIの出力や動作のばらつきを統計学で評価し、信頼性と計算効率を両立するための確率的な制御法を研究します。",
+      "en": "We use statistics to assess randomness in AI outputs and behavior, and develop probabilistic methods to control that behavior reliably and efficiently."
+    },
+    "paragraphs": [
+      {
+        "ja": "AIは、同じ入力に対しても異なる応答を返すことがあります。このばらつきを観測データから評価し、いつ追加の応答を集め、いつ収集を止めて判断するかを、得られた結果に応じて決める方法を研究します。目標は、誤った判断の確率を抑えながら、必要な試行回数や計算量を減らすことです。",
+        "en": "AI systems may return different responses to the same input. We use observed outputs to assess this variability and develop methods that decide, as evidence accumulates, whether to collect more responses or stop and make a decision. The aim is to limit the probability of an erroneous decision while reducing the number of trials and the computational cost."
+      },
+      {
+        "ja": "たとえば、大規模言語モデルに同じ質問を繰り返し与えたとき、指定した回答が最も出やすいといつ判断できるかを調べます。これはモデルの回答分布についての判断であり、その回答が事実として正しいこととは区別します。こうした確率的な制御を支える逐次推論や多重検定に加え、高次元データにおける推定と不確かさの評価も研究します。",
+        "en": "For example, when a large language model answers the same question repeatedly, we study when the evidence is strong enough to conclude that a prespecified answer is the most likely. This is a statement about the model’s response distribution, not about the factual correctness of the answer. We study sequential inference and multiple testing underlying such probabilistic control, as well as estimation and uncertainty quantification for high-dimensional data."
+      }
+    ],
+    "papers": [
+      {
+        "title": "CITE: Anytime-Valid Statistical Inference in LLM Self-Consistency",
+        "authors": "Hirofumi Ota, Naoto Iwase, Yuki Ichihara, Junpei Komiyama, Masaaki Imaizumi",
+        "year": 2026,
+        "status": {
+          "ja": "NeurIPS 採択",
+          "en": "Accepted at NeurIPS"
+        },
+        "url": "https://arxiv.org/abs/2605.05873",
+        "description": {
+          "ja": "観測結果に応じて回答の収集を打ち切っても、指定した回答が唯一の最頻回答だと誤って判定する確率を制御します。",
+          "en": "The method controls the probability of falsely certifying a prespecified answer as the unique mode, even under data-dependent stopping."
+        }
+      },
+      {
+        "title": "Moment-Based Adjustments of Statistical Inference in High-Dimensional Generalized Linear Models",
+        "authors": "Kazuma Sawaya, Yoshimasa Uematsu, Masaaki Imaizumi",
+        "year": 2026,
+        "status": {
+          "ja": "Electronic Journal of Statistics, 20(2)",
+          "en": "Electronic Journal of Statistics, 20(2)"
+        },
+        "url": "https://doi.org/10.1214/26-EJS2579",
+        "description": {
+          "ja": "高次元の一般化線形モデルで、応答のモーメントを利用して信頼区間の被覆率を補正します。",
+          "en": "The method uses response moments to construct calibrated confidence intervals in high-dimensional generalized linear models."
+        }
+      },
+      {
+        "title": "Local Simultaneous True-Discovery Bounds",
+        "authors": "Eugenio Clerico, Hirofumi Ota, Masaaki Imaizumi",
+        "year": 2026,
+        "status": {
+          "ja": "arXiv プレプリント",
+          "en": "arXiv preprint"
+        },
+        "url": "https://arxiv.org/abs/2612.07282",
+        "description": {
+          "ja": "複数の仮説を調べるとき、着目する仮説群ごとに利用できる情報が異なる場合の同時的な保証を研究します。",
+          "en": "The paper studies simultaneous guarantees on true discoveries when the information available depends on the set of hypotheses being queried."
+        }
+      },
+      {
+        "title": "High-dimensional single-index models: link estimation and marginal inference",
+        "authors": "Kazuma Sawaya, Yoshimasa Uematsu, Masaaki Imaizumi",
+        "year": 2026,
+        "url": "https://doi.org/10.1093/imaiai/iaag032",
+        "status": {
+          "ja": "Information and Inference: A Journal of the IMA, 15(3), iaag032",
+          "en": "Information and Inference: A Journal of the IMA, 15(3), iaag032"
+        }
+      },
+      {
+        "title": "Universality of estimators for high-dimensional linear models with block dependency",
+        "authors": "Toshiki Tsuda, Masaaki Imaizumi",
+        "year": 2026,
+        "url": "https://doi.org/10.3150/25-BEJ1941",
+        "status": {
+          "ja": "Bernoulli, 32(3)",
+          "en": "Bernoulli, 32(3)"
+        }
+      },
+      {
+        "title": "Benign overfitting of non-sparse high-dimensional linear regression with correlated noise",
+        "authors": "Toshiki Tsuda, Masaaki Imaizumi",
+        "year": 2024,
+        "url": "https://doi.org/10.1214/24-EJS2297",
+        "status": {
+          "ja": "Electronic Journal of Statistics 18(2)",
+          "en": "Electronic Journal of Statistics 18(2)"
+        }
+      },
+      {
+        "title": "High-dimensional Contextual Bandit Problem without Sparsity",
+        "authors": "Junpei Komiyama, Masaaki Imaizumi",
+        "year": 2023,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/9b35a0a20d617dc68ae98a7a57df2f51-Abstract-Conference.html",
+        "status": {
+          "ja": "NeurIPS 2023",
+          "en": "NeurIPS 2023"
+        }
+      },
+      {
+        "title": "Instrumental variable regression via kernel maximum moment loss",
+        "authors": "Rui Zhang, Masaaki Imaizumi, Bernhard Schölkopf, Krikamol Muandet",
+        "year": 2023,
+        "url": "https://doi.org/10.1515/jci-2022-0073",
+        "status": {
+          "ja": "Journal of Causal Inference 11(1)",
+          "en": "Journal of Causal Inference 11(1)"
+        }
+      },
+      {
+        "title": "Unified Perspective on Probability Divergence via the Density-Ratio Likelihood: Bridging KL-Divergence and Integral Probability Metrics",
+        "authors": "Masahiro Kato, Masaaki Imaizumi, Kentaro Minami",
+        "year": 2023,
+        "url": "https://proceedings.mlr.press/v206/kato23a.html",
+        "status": {
+          "ja": "AISTATS 2023, PMLR 206, 5271–5298",
+          "en": "AISTATS 2023, PMLR 206, 5271–5298"
+        }
+      },
+      {
+        "title": "Extended Wasserstein-GAN Approach to Causal Distribution Learning: Density-Free Estimation and Minimax Optimality",
+        "authors": "Shu Tamano, Masaaki Imaizumi",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2605.10206",
+        "status": {
+          "ja": "NeurIPS 2026 採択",
+          "en": "NeurIPS 2026 (accepted)"
+        }
+      }
+    ],
+    "resources": [
+      {
+        "title": {
+          "ja": "Wasserstein距離の統計的推論",
+          "en": "Hypothesis Test and Confidence Analysis With Wasserstein Distance on General Dimension"
+        },
+        "url": "https://arxiv.org/abs/1910.07773"
+      }
+    ],
+    "illustration": {
+      "file": "research/mathematical-statistics.webp",
+      "width": 1080,
+      "height": 720,
+      "alt": {
+        "ja": "観測点と曲線、その周囲の帯で、推定の不確かさを表した概念図。",
+        "en": "Observations, a fitted curve, and a band around it illustrate uncertainty in estimation."
+      }
+    }
+  },
+  {
+    "id": "non-euclidean-data",
+    "legacy_anchors": [
+      "complex-data",
+      "optimal-transport",
+      "detail-complex-data"
+    ],
+    "title": {
+      "ja": "非ユークリッドデータの数理",
+      "en": "Mathematics of Non-Euclidean Data"
+    },
+    "summary": {
+      "ja": "分布・関数・形状などを一つの観測として扱う「オブジェクトデータ解析」を研究します。それぞれの構造を活かし、データを比較・予測するための理論を構築します。",
+      "en": "We study object data analysis, treating distributions, functions, and shapes as individual observations. We develop theory for comparing and predicting these objects while respecting their structure."
+    },
+    "paragraphs": [
+      {
+        "ja": "分布・関数・形状など、それ自体が構造をもつ対象を一つの観測とする「オブジェクトデータ解析」を研究します。分布データはその一例です。とくに、対象間の距離や空間の幾何が通常のベクトルデータとは異なる場合に、構造を保って比較・推定・予測する方法を考えます。",
+        "en": "We study object data analysis, in which structured objects such as distributions, functions, and shapes are treated as individual observations. Distributional data are one example. We focus on how to compare, estimate, and predict objects while respecting their structure, particularly when the distances or geometry differ from those of ordinary vector data."
+      },
+      {
+        "ja": "例えば、最適輸送を用いて、分布が変わるときに「どこへ移動したか」と「どこで量が増減したか」を推定します。また、フレシェ回帰では対象に合った距離を使ってオブジェクトを予測し、多様体上の生成モデルではデータが属する空間の幾何を活かします。",
+        "en": "For example, optimal transport lets us estimate where mass moves and where it grows or shrinks as distributions change. Fréchet regression uses a distance suited to the objects being predicted, while generative models on manifolds use the geometry of the space in which the data live."
+      }
+    ],
+    "papers": [
+      {
+        "title": "Minimax Optimal Estimation of Transport-Growth Pairs in Unbalanced Optimal Transport",
+        "authors": "Donlapark Ponnoprat, Noboru Isobe, Masaaki Imaizumi",
+        "year": 2026,
+        "status": {
+          "ja": "NeurIPS 採択",
+          "en": "Accepted at NeurIPS"
+        },
+        "url": "https://arxiv.org/abs/2605.08705",
+        "description": {
+          "ja": "総量の異なる分布間で、移動と増減を同時に推定する方法と、その統計的な限界を示します。",
+          "en": "The paper develops estimators and statistical limits for jointly recovering transport and growth between distributions of unequal mass."
+        }
+      },
+      {
+        "title": "Minimax Rates of Estimation for Optimal Transport Map between Infinite-Dimensional Spaces",
+        "authors": "Donlapark Ponnoprat, Masaaki Imaizumi",
+        "year": 2025,
+        "status": {
+          "ja": "arXiv プレプリント（2026年改訂）",
+          "en": "arXiv preprint, revised in 2026"
+        },
+        "url": "https://arxiv.org/abs/2505.13570",
+        "description": {
+          "ja": "関数などが属する無限次元空間で、最適輸送写像の推定精度を理論的に調べます。",
+          "en": "The paper characterizes estimation rates for optimal transport maps on infinite-dimensional spaces, such as spaces of functions."
+        }
+      },
+      {
+        "title": "Circularly Sliced Transport Couplings for Riemannian Flow Matching",
+        "authors": "Kento Kaetsu, Noboru Isobe, Masaaki Imaizumi",
+        "year": 2026,
+        "status": {
+          "ja": "arXiv プレプリント",
+          "en": "arXiv preprint"
+        },
+        "url": "https://arxiv.org/abs/2612.01362",
+        "description": {
+          "ja": "多様体上の生成モデルに向けて、円への射影と最適輸送を使ってデータの対応づけを構成します。",
+          "en": "The paper builds couplings for generative modeling on manifolds using circular slices and optimal transport."
+        }
+      },
+      {
+        "title": "Wasserstein k-Centers Clustering for Distributional Data",
+        "authors": "Ryo Okano, Masaaki Imaizumi",
+        "year": 2025,
+        "url": "https://doi.org/10.1007/s11222-025-10662-2",
+        "status": {
+          "ja": "Statistics and Computing, 35, 124",
+          "en": "Statistics and Computing, 35, 124"
+        }
+      },
+      {
+        "title": "Distribution-on-distribution regression with Wasserstein metric: Multivariate Gaussian case",
+        "authors": "Ryo Okano, Masaaki Imaizumi",
+        "year": 2024,
+        "url": "https://doi.org/10.1016/j.jmva.2024.105334",
+        "status": {
+          "ja": "Journal of Multivariate Analysis 203, 105334",
+          "en": "Journal of Multivariate Analysis 203, 105334"
+        }
+      },
+      {
+        "title": "Augmented projection Wasserstein distances: Multi-dimensional projection with neural surface",
+        "authors": "Miyu Sugimoto, Ryo Okano, Masaaki Imaizumi",
+        "year": 2024,
+        "url": "https://doi.org/10.1016/j.jspi.2024.106185",
+        "status": {
+          "ja": "Journal of Statistical Planning and Inference 233, 106185",
+          "en": "Journal of Statistical Planning and Inference 233, 106185"
+        }
+      },
+      {
+        "title": "Fast Convergence on Perfect Classification for Functional Data",
+        "authors": "Tomoya Wakayama, Masaaki Imaizumi",
+        "year": 2024,
+        "url": "https://www3.stat.sinica.edu.tw/sstest/j34n3/J34N324/J34N324.html",
+        "status": {
+          "ja": "Statistica Sinica 34(3), 1801–1819",
+          "en": "Statistica Sinica 34(3), 1801–1819"
+        }
+      },
+      {
+        "title": "Inference for Projection-Based Wasserstein Distances on Finite Spaces",
+        "authors": "Ryo Okano, Masaaki Imaizumi",
+        "year": 2024,
+        "url": "https://www3.stat.sinica.edu.tw/statistica/J34N2/J34N207/J34N207.html",
+        "status": {
+          "ja": "Statistica Sinica 34(2), 657–677",
+          "en": "Statistica Sinica 34(2), 657–677"
+        }
+      },
+      {
+        "title": "Fréchet Kernel for Trajectory Data Analysis",
+        "authors": "Koh Takeuchi, Masaaki Imaizumi, Shunsuke Kanda, Yasuo Tabei, Keisuke Fujii, Ken Yoda, Masakazu Ishihata, Takuya Maekawa",
+        "year": 2021,
+        "url": "https://doi.org/10.1145/3474717.3483949",
+        "status": {
+          "ja": "ACM SIGSPATIAL 2021, 221–224",
+          "en": "ACM SIGSPATIAL 2021, 221–224"
+        }
+      },
+      {
+        "title": "PCA-based estimation for functional linear regression with functional responses",
+        "authors": "Masaaki Imaizumi, Kengo Kato",
+        "year": 2018,
+        "url": "https://doi.org/10.1016/j.jmva.2017.10.001",
+        "status": {
+          "ja": "Journal of Multivariate Analysis 163, 15–36",
+          "en": "Journal of Multivariate Analysis 163, 15–36"
+        }
+      },
+      {
+        "title": "A Simple Method to Construct Confidence Bands in Functional Linear Regression",
+        "authors": "Masaaki Imaizumi, Kengo Kato",
+        "year": 2019,
+        "url": "https://doi.org/10.5705/ss.202017.0208",
+        "status": {
+          "ja": "Statistica Sinica 29(4), 2055–2081",
+          "en": "Statistica Sinica 29(4), 2055–2081"
+        }
+      }
+    ],
+    "resources": [
+      {
+        "title": {
+          "ja": "関数データと作用素推定",
+          "en": "PCA-based Estimation for Functional Linear Regression with Functional Responses"
+        },
+        "url": "https://arxiv.org/abs/1609.00286"
+      },
+      {
+        "title": {
+          "ja": "高次テンソルの特殊分解と補完",
+          "en": "On Tensor Train Rank Minimization: Statistical Efficiency and Scalable Algorithm"
+        },
+        "url": "https://arxiv.org/abs/1708.00132"
+      },
+      {
+        "title": {
+          "ja": "グラフ極限と密度関数推定",
+          "en": "Statistically Efficient Estimation for Non-Smooth Probability Densities"
+        },
+        "url": "https://proceedings.mlr.press/v84/imaizumi18a.html"
+      }
+    ],
+    "illustration": {
+      "file": "research/non-euclidean-data.webp",
+      "width": 1080,
+      "height": 720,
+      "alt": {
+        "ja": "二つの曲面上の点を光の線で結び、幾何をもつデータの対応づけを表した概念図。",
+        "en": "Lines connect points on two curved surfaces, illustrating how geometric data can be matched."
+      }
+    }
+  }
+]

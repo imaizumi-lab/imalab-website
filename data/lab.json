@@ -1,0 +1,597 @@
+{
+  "title": {
+    "ja": "今泉研究室",
+    "en": "Imaizumi Laboratory"
+  },
+  "subtitle": {
+    "ja": "数理統計・機械学習",
+    "en": "Mathematical Statistics & Machine Learning"
+  },
+  "intro": {
+    "ja": "今泉研究室は2020年4月より東京大学で活動しています。統計学と数理科学を基盤として、深層学習や無限次元データをはじめとする現代のデータ科学を理解し、それらの原理を説明する新しい理論を構築します。",
+    "en": "The Imaizumi Laboratory has been based at the University of Tokyo since April 2020. Drawing on statistics and mathematical sciences, we aim to understand modern data science—including deep learning and infinite-dimensional data—and build mathematical theories that explain its underlying principles."
+  },
+  "affiliation": [
+    {
+      "label": {
+        "ja": "東京大学 総合文化研究科 広域科学専攻 相関基礎科学系 / 先進科学研究機構",
+        "en": "Department of Basic Science, Graduate School of Arts and Sciences, The University of Tokyo / Komaba Institute for Science"
+      },
+      "url": "https://dbs.c.u-tokyo.ac.jp/",
+      "secondary_url": "https://kis.c.u-tokyo.ac.jp/"
+    },
+    {
+      "label": {
+        "ja": "東京大学 経済学研究科 統計学コース",
+        "en": "Statistics Course, Graduate School of Economics, The University of Tokyo"
+      },
+      "url": "https://www.stat.e.u-tokyo.ac.jp/"
+    },
+    {
+      "label": {
+        "ja": "理化学研究所 革新知能統合研究センター",
+        "en": "RIKEN Center for Advanced Intelligence Project"
+      },
+      "url": "https://aip.riken.jp/?lang=ja"
+    }
+  ],
+  "social": [
+    {
+      "label": {
+        "ja": "新着情報（X / Twitter）",
+        "en": "Latest updates (X / Twitter)"
+      },
+      "url": "https://twitter.com/imalab_org"
+    }
+  ],
+  "join": [
+    {
+      "title": {
+        "ja": "学生募集",
+        "en": "Prospective Students"
+      },
+      "paragraphs": [
+        {
+          "ja": "統計学や機械学習の研究に関心があり、物事を自ら整理し、理解することを楽しめる方を歓迎します。",
+          "en": "We welcome students interested in research in statistics and machine learning who enjoy organizing ideas and developing their own understanding."
+        },
+        {
+          "ja": "質問や研究室見学の希望は、今泉（imaizumi@g.ecc.u-tokyo.ac.jp）までご連絡ください。なお、大学院の研究生制度による受入れは行っていません。",
+          "en": "Please contact Imaizumi (imaizumi@g.ecc.u-tokyo.ac.jp) with questions or to arrange a lab visit. We do not accept non-degree graduate research students through the graduate research student system."
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": {
+        "ja": "学部生",
+        "en": "Undergraduate Students"
+      },
+      "paragraphs": [
+        {
+          "ja": "学部生として所属するには、東京大学教養学部後期課程の統合自然科学科・数理自然科学コースに進学する必要があります。",
+          "en": "Undergraduate students must enter the Mathematical Sciences course of the Department of Integrated Sciences in the senior division of the College of Arts and Sciences, the University of Tokyo."
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "ja": "統合自然科学科",
+            "en": "Department of Integrated Sciences"
+          },
+          "url": "https://www.integrated.c.u-tokyo.ac.jp/"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ja": "修士課程",
+        "en": "Master's Students"
+      },
+      "paragraphs": [
+        {
+          "ja": "修士課程の学生は、次のいずれかの大学院に入学する必要があります。",
+          "en": "To join the lab as a master's student, applicants must be admitted to one of the following graduate programs."
+        },
+        {
+          "ja": "総合文化研究科・広域科学専攻相関基礎科学系：今泉研はCグループ（物性理論・統計力学）に属します。入学試験は主に物理の問題です。",
+          "en": "Department of Basic Science, Graduate School of Arts and Sciences: the lab belongs to Group C (condensed matter theory and statistical mechanics). The entrance examination focuses primarily on physics."
+        },
+        {
+          "ja": "経済学研究科・統計学コース：理論統計学を中心としており、入学試験は数学・統計学です。",
+          "en": "Statistics Course, Graduate School of Economics: the program focuses on theoretical statistics, with an entrance examination in mathematics and statistics."
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "ja": "相関基礎科学系",
+            "en": "Department of Basic Science"
+          },
+          "url": "https://dbs.c.u-tokyo.ac.jp/"
+        },
+        {
+          "label": {
+            "ja": "経済学研究科 統計学コース",
+            "en": "Statistics Course, Graduate School of Economics"
+          },
+          "url": "https://www.stat.e.u-tokyo.ac.jp/"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ja": "博士課程",
+        "en": "Doctoral Students"
+      },
+      "paragraphs": [
+        {
+          "ja": "博士課程の学生は、総合文化研究科・広域科学専攻相関基礎科学系と経済学研究科・統計学コースの両方で受け入れています。",
+          "en": "The lab accepts doctoral students through both the Department of Basic Science, Graduate School of Arts and Sciences, and the Statistics Course, Graduate School of Economics."
+        },
+        {
+          "ja": "博士課程では、学生自身の研究関心と研究室の研究とのマッチングが重要です。進学を検討している方は、出願に先立ち、まず今泉と事前面談を行ってください。",
+          "en": "For doctoral study, it is important that the student’s research interests match the research conducted in the lab. Prospective doctoral students should first arrange a meeting with Professor Imaizumi before applying."
+        },
+        {
+          "ja": "総合文化研究科・広域科学専攻相関基礎科学系：入学試験は筆記試験と面接です。筆記試験は研究内容に近い分野から出題されます。面接では、修士論文またはそれに相当する研究成果を発表し、口頭試問を受けます。",
+          "en": "Department of Basic Science, Graduate School of Arts and Sciences: the entrance examination consists of a written examination and an interview. The written examination covers a field related to the applicant’s research. The interview is an oral examination in which applicants present their master’s thesis or equivalent research results."
+        },
+        {
+          "ja": "経済学研究科・統計学コース：入学試験は面接です。修士論文またはそれに相当する研究成果を発表する口頭試問を受けます。また、修士課程の段階で、統計学のコアコースに相当する教育を受けていることが求められます。",
+          "en": "Statistics Course, Graduate School of Economics: the entrance examination consists of an interview, which is an oral examination in which applicants present their master’s thesis or equivalent research results. Applicants must also have received education equivalent to the core courses in statistics at the master’s level."
+        },
+        {
+          "ja": "出願や入学試験の詳細については、各専攻・コースの最新の募集要項をご確認ください。",
+          "en": "For details on applications and entrance examinations, please consult the latest admissions guidelines for the relevant program."
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "ja": "相関基礎科学系",
+            "en": "Department of Basic Science"
+          },
+          "url": "https://dbs.c.u-tokyo.ac.jp/"
+        },
+        {
+          "label": {
+            "ja": "経済学研究科 統計学コース",
+            "en": "Statistics Course, Graduate School of Economics"
+          },
+          "url": "https://www.stat.e.u-tokyo.ac.jp/"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ja": "PD・研究員募集",
+        "en": "Postdoctoral and Research Positions"
+      },
+      "paragraphs": [
+        {
+          "ja": "統計的機械学習の理論・手法に関する研究を進める特任研究員および特任助教を随時募集しています。詳細は今泉までお問い合わせください。",
+          "en": "We welcome inquiries from prospective project researchers and project assistant professors who will advance research on the theory and methods of statistical machine learning. Please contact Imaizumi for further details."
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": {
+        "ja": "共同研究・講演",
+        "en": "Collaboration and Talks"
+      },
+      "paragraphs": [
+        {
+          "ja": "研究に関する共同研究や講演の依頼についても、今泉へお気軽にご連絡ください。経歴や研究実績は個人サイトに掲載しています。",
+          "en": "We welcome inquiries about research collaboration and invitations to give talks. Please contact Imaizumi directly. Further information about his background and research output can be found on his personal website."
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "ja": "今泉允聡 個人サイト",
+            "en": "Masaaki Imaizumi — Personal Website"
+          },
+          "url": "https://sites.google.com/view/mimaizumi/home_JP"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "group": {
+        "ja": "研究室主宰",
+        "en": "Principal Investigator"
+      },
+      "members": [
+        {
+          "name": "今泉允聡",
+          "role": {
+            "ja": "東京大学 准教授／理研 チームディレクター／京都大学 特定准教授",
+            "en": "Associate Professor, The University of Tokyo / Team Director, RIKEN / Program-Specific Associate Professor, Kyoto University"
+          },
+          "url": "https://sites.google.com/view/mimaizumi/home_JP"
+        }
+      ]
+    },
+    {
+      "group": {
+        "ja": "教員・研究員",
+        "en": "Faculty & Researchers"
+      },
+      "members": [
+        {
+          "name": "Guillaume Braun",
+          "role": {
+            "ja": "理研 研究員",
+            "en": "Research Scientist, RIKEN"
+          },
+          "url": "https://glmbraun.github.io/"
+        },
+        {
+          "name": "大田浩史",
+          "role": {
+            "ja": "東京大学 特任助教",
+            "en": "Project Assistant Professor, The University of Tokyo"
+          },
+          "url": "https://sites.google.com/site/hohtastats/home"
+        },
+        {
+          "name": "磯部伸",
+          "role": {
+            "ja": "理研 基礎科学特別研究員／ACT-X",
+            "en": "Special Postdoctoral Researcher, RIKEN / ACT-X"
+          },
+          "url": "https://researchmap.jp/noboru-isobe"
+        },
+        {
+          "name": "佐藤広大",
+          "role": {
+            "ja": "東京大学 特任助教",
+            "en": "Project Assistant Professor, The University of Tokyo"
+          },
+          "url": "https://researchmap.jp/k_sato"
+        },
+        {
+          "name": "早瀬友裕",
+          "role": {
+            "ja": "理研 研究員",
+            "en": "Research Scientist, RIKEN"
+          },
+          "url": "https://thayafluss.net/"
+        }
+      ]
+    },
+    {
+      "group": {
+        "ja": "学術職員",
+        "en": "Academic Staff"
+      },
+      "members": [
+        {
+          "name": "上阪幸子",
+          "role": {
+            "ja": "学術職員",
+            "en": "Academic Staff"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "ja": "博士課程",
+        "en": "Doctoral Students"
+      },
+      "members": [
+        {
+          "name": "澤谷一磨",
+          "role": {
+            "ja": "本郷／学振DC1・ACT-X",
+            "en": "Hongo / JSPS DC1, ACT-X"
+          },
+          "url": "https://sawaya-ka.github.io/"
+        },
+        {
+          "name": "吉田直生",
+          "role": {
+            "ja": "駒場／学振DC2",
+            "en": "Komaba / JSPS DC2"
+          },
+          "url": "https://sites.google.com/view/naoki-yoshida/"
+        },
+        {
+          "name": "酒井真菜",
+          "role": {
+            "ja": "本郷／理研JRA・創発RA",
+            "en": "Hongo / RIKEN JRA, FOREST RA"
+          },
+          "url": "https://manasakai.github.io/"
+        },
+        {
+          "name": "牟田篤兄",
+          "role": {
+            "ja": "駒場／理研JRA",
+            "en": "Komaba / RIKEN JRA"
+          }
+        },
+        {
+          "name": "玉野史結",
+          "role": {
+            "ja": "駒場／社会人",
+            "en": "Komaba / Working professional"
+          },
+          "url": "https://shutech2001.github.io/"
+        },
+        {
+          "name": "西山颯大",
+          "role": {
+            "ja": "駒場／理研RAssoc.",
+            "en": "Komaba / RIKEN RAssoc."
+          },
+          "url": "https://sotanishy.github.io/"
+        },
+        {
+          "name": "伊藤蓮",
+          "role": {
+            "ja": "駒場／社会人",
+            "en": "Komaba / Working professional"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "ja": "修士課程",
+        "en": "Master's Students"
+      },
+      "members": [
+        {
+          "name": "稲垣然",
+          "role": {
+            "ja": "駒場",
+            "en": "Komaba"
+          }
+        },
+        {
+          "name": "加悦憲人",
+          "role": {
+            "ja": "駒場",
+            "en": "Komaba"
+          }
+        },
+        {
+          "name": "葛本大志",
+          "role": {
+            "ja": "本郷",
+            "en": "Hongo"
+          }
+        },
+        {
+          "name": "櫻井太喜",
+          "role": {
+            "ja": "駒場",
+            "en": "Komaba"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "ja": "学部生・インターン",
+        "en": "Undergraduates & Interns"
+      },
+      "members": [
+        {
+          "name": "金丸潤之介",
+          "role": {
+            "ja": "駒場",
+            "en": "Komaba"
+          }
+        },
+        {
+          "name": "木野蓮太郎",
+          "role": {
+            "ja": "駒場",
+            "en": "Komaba"
+          }
+        },
+        {
+          "name": "木村紫音",
+          "role": {
+            "ja": "駒場",
+            "en": "Komaba"
+          }
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "email": "imaizumi@g.ecc.u-tokyo.ac.jp",
+    "address": {
+      "ja": "東京都目黒区駒場3-8-1",
+      "en": "3-8-1 Komaba, Meguro-ku, Tokyo, Japan"
+    },
+    "room": {
+      "ja": "東京大学 駒場キャンパス 16号館610B室",
+      "en": "The University of Tokyo, Komaba Campus, Building 16, Room 610B"
+    }
+  },
+  "links": [
+    {
+      "label": {
+        "ja": "東京大学",
+        "en": "The University of Tokyo"
+      },
+      "url": "https://www.u-tokyo.ac.jp/ja/index.html"
+    },
+    {
+      "label": {
+        "ja": "総合文化研究科",
+        "en": "Graduate School of Arts and Sciences"
+      },
+      "url": "https://www.c.u-tokyo.ac.jp/"
+    },
+    {
+      "label": {
+        "ja": "広域科学専攻 相関基礎科学系",
+        "en": "Department of Basic Science"
+      },
+      "url": "https://dbs.c.u-tokyo.ac.jp/"
+    },
+    {
+      "label": {
+        "ja": "先進科学研究機構",
+        "en": "Komaba Institute for Science"
+      },
+      "url": "https://kis.c.u-tokyo.ac.jp/"
+    },
+    {
+      "label": {
+        "ja": "統計数理研究所",
+        "en": "The Institute of Statistical Mathematics"
+      },
+      "url": "https://www.ism.ac.jp/"
+    },
+    {
+      "label": {
+        "ja": "理化学研究所AIPセンター",
+        "en": "RIKEN Center for Advanced Intelligence Project"
+      },
+      "url": "https://aip.riken.jp/?lang=ja"
+    },
+    {
+      "label": {
+        "ja": "JSTさきがけ",
+        "en": "JST PRESTO"
+      },
+      "url": "https://www.jst.go.jp/kisoken/presto/"
+    },
+    {
+      "label": {
+        "ja": "JST創発",
+        "en": "JST FOREST"
+      },
+      "url": "https://www.jst.go.jp/souhatsu/"
+    },
+    {
+      "label": {
+        "ja": "日本統計学会",
+        "en": "The Japan Statistical Society"
+      },
+      "url": "https://www.jss.gr.jp/"
+    },
+    {
+      "label": {
+        "ja": "情報論的学習理論ワークショップ（IBIS）",
+        "en": "Information-Based Induction Sciences and Machine Learning (IBIS)"
+      },
+      "url": "https://ibisml.org/"
+    }
+  ],
+  "_source": {
+    "url": "https://www.imalab.org/",
+    "checked": "2026-12-12",
+    "notes": [
+      "Students' Komaba/Hongo campuses were recovered from the blue/green styling in the source HTML.",
+      "伊藤蓮 is listed but the old site's hyperlink points to 西山颯大's personal site. That link is intentionally omitted until a correct one is supplied.",
+      "English descriptions are translations; Japanese member names are preserved instead of inferring romanization. Affiliations and recruitment details reproduce the information currently listed, not an independent verification of the current appointments."
+    ]
+  },
+  "student_life": {
+    "title": {
+      "ja": "入学希望の学生の方へ",
+      "en": "For prospective students"
+    },
+    "intro": {
+      "ja": "今泉研究室では、自分の研究に取り組むとともに、定期的なミーティングやゼミを通じて研究への理解を深めていきます。研究テーマや研究の進め方についても、一人ひとりの関心に合わせて柔軟に議論します。",
+      "en": "At the Imaizumi Laboratory, students pursue their own research while deepening their understanding through regular meetings and seminars. We discuss research topics and approaches flexibly, in line with each student’s interests."
+    },
+    "activities_title": {
+      "ja": "研究室の活動",
+      "en": "Lab activities"
+    },
+    "activities": [
+      {
+        "title": {
+          "ja": "学生ミーティング",
+          "en": "Student meetings"
+        },
+        "frequency": {
+          "ja": "2週間に1回（学期中）",
+          "en": "Every two weeks during term"
+        },
+        "description": {
+          "ja": "それぞれの研究の進捗や疑問を共有し、学生同士で互いの研究について議論します。",
+          "en": "Students share their research progress and questions, and discuss one another’s work."
+        }
+      },
+      {
+        "title": {
+          "ja": "輪読ゼミ",
+          "en": "Reading seminar"
+        },
+        "frequency": {
+          "ja": "週1回（学期中）",
+          "en": "Weekly during term"
+        },
+        "description": {
+          "ja": "論文や書籍などを読み、内容について議論しながら、研究に必要な知識や理解を深めます。",
+          "en": "Participants read papers or books together and discuss their content to deepen the understanding needed for research."
+        }
+      },
+      {
+        "title": {
+          "ja": "個別の研究議論",
+          "en": "Individual research discussions"
+        },
+        "frequency": {
+          "ja": "少人数で実施",
+          "en": "In small groups"
+        },
+        "description": {
+          "ja": "それぞれの研究テーマについて少人数で議論し、研究の方向性や取り組んでいる課題を相談します。",
+          "en": "Small-group discussions focus on each student’s research topic, its direction and the questions they are working on."
+        }
+      }
+    ],
+    "themes_title": {
+      "ja": "研究テーマの決め方",
+      "en": "Choosing a research topic"
+    },
+    "themes": [
+      {
+        "title": {
+          "ja": "自分の興味からテーマを見つける",
+          "en": "Develop a topic from your own interests"
+        },
+        "description": {
+          "ja": "学生自身の興味のあるトピックを出発点に、教員や研究員と議論を重ねながら研究の問いを整理し、自分で研究テーマを見つけていく方法です。",
+          "en": "Start from a topic that interests you, refine the research questions through discussions with faculty and researchers, and identify your own research topic."
+        }
+      },
+      {
+        "title": {
+          "ja": "研究室のテーマに取り組む",
+          "en": "Work on a topic offered by the lab"
+        },
+        "description": {
+          "ja": "研究室で取り組んでいる研究テーマの提供を受け、具体的な問題から研究を始める方法です。",
+          "en": "Begin with a concrete research problem offered by the lab, drawing on its ongoing research themes."
+        }
+      }
+    ],
+    "themes_note": {
+      "ja": "研究テーマの決め方は一律ではありません。学生の関心や研究の進展に応じて、これらの方法を柔軟に選択できます。",
+      "en": "There is no single required way to choose a topic. Students can select either approach flexibly, according to their interests and how their research develops."
+    },
+    "mentorship_title": {
+      "ja": "研究指導・メンタリング",
+      "en": "Research supervision and mentoring"
+    },
+    "mentorship": {
+      "ja": "今泉との研究議論に加えて、研究室の助教や研究員からメンタリングを受けることも可能です。自身の研究テーマや関心に応じて、さまざまな専門性を持つ研究者と議論しながら研究を進められます。",
+      "en": "In addition to research discussions with Professor Imaizumi, students may receive mentoring from the lab’s assistant professors and researchers. Depending on their research topic and interests, they can discuss their work with researchers who bring different areas of expertise."
+    }
+  }
+}

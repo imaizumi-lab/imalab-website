@@ -1,0 +1,538 @@
+[
+  {
+    "year": 2027,
+    "title": "Fast Learning Rate Transfer in Shallow Linear Networks at Growing Training Horizons",
+    "authors": "Mana Sakai, Masaaki Imaizumi",
+    "venue": "ICLR 2027 (accepted)",
+    "url": "https://arxiv.org/abs/2609.35029",
+    "kind": "Conference"
+  },
+  {
+    "year": 2027,
+    "title": "Overfitting of Spectral Gradient Descent: How Matrix Geometry Shapes Generalization and Implicit Bias",
+    "authors": "Guillaume Braun, Ichiro Hashimoto, Masaaki Imaizumi",
+    "venue": "ICLR 2027 (accepted)",
+    "url": "https://arxiv.org/abs/2609.32270",
+    "kind": "Conference"
+  },
+  {
+    "year": 2027,
+    "title": "SHARE: Rectified Half-Space Preservation for Balancing Concept Erasure and Retention",
+    "authors": "Yuhta Takida, Naoki Murata, Takashi Shibuya, Masaaki Imaizumi, Chieh-Hsin Lai, Toshimitsu Uesaka, Yuki Mitsufuji",
+    "venue": "ICLR 2027 (accepted)",
+    "url": "https://openreview.net/forum?id=f3IuZ7rXVD",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Minimax Optimal Estimation of Transport-Growth Pairs in Unbalanced Optimal Transport",
+    "authors": "Donlapark Ponnoprat, Noboru Isobe, Masaaki Imaizumi",
+    "venue": "NeurIPS 2026 (accepted)",
+    "url": "https://arxiv.org/abs/2605.08705",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Extended Wasserstein-GAN Approach to Causal Distribution Learning: Density-Free Estimation and Minimax Optimality",
+    "authors": "Shu Tamano, Masaaki Imaizumi",
+    "venue": "NeurIPS 2026 (accepted)",
+    "url": "https://arxiv.org/abs/2605.10206",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Spectrum-Adaptive Generalization Bounds for Trained Deep Transformers",
+    "authors": "Mana Sakai, Masaaki Imaizumi",
+    "venue": "NeurIPS 2026 (accepted)",
+    "url": "https://arxiv.org/abs/2605.07297",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Training-Induced Escape from Token Clustering in a Mean-Field Formulation of Transformers",
+    "authors": "Noboru Isobe, Daisuke Inoue, Masaaki Imaizumi",
+    "venue": "NeurIPS 2026 (accepted)",
+    "url": "https://arxiv.org/abs/2605.07772",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "CITE: Anytime-Valid Statistical Inference in LLM Self-Consistency",
+    "authors": "Hirofumi Ota, Naoto Iwase, Yuki Ichihara, Junpei Komiyama, Masaaki Imaizumi",
+    "venue": "NeurIPS 2026 (accepted)",
+    "url": "https://arxiv.org/abs/2605.05873",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Optimal In-Context Learning of Autoregressive Processes under Heterogeneous Second-Order Moments of the Prompts",
+    "authors": "Hanna Tseran, Masaaki Imaizumi",
+    "venue": "NeurIPS 2026 (accepted)",
+    "url": "https://openreview.net/forum?id=OEIZ6QQAsu",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Dichotomy of Feature Learning and Unlearning: Fast-Slow Analysis on Neural Networks with Stochastic Gradient Descent",
+    "authors": "Shota Imai, Sota Nishiyama, Masaaki Imaizumi",
+    "venue": "ICML 2026, PMLR 306, 49670–49702",
+    "url": "https://proceedings.mlr.press/v306/imai26a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Spectral Gradient Descent Mitigates Anisotropy-Driven Misalignment: A Case Study in Phase Retrieval",
+    "authors": "Guillaume Braun, Han Bao, Wei Huang, Masaaki Imaizumi",
+    "venue": "ICML 2026, PMLR 306, 9687–9733",
+    "url": "https://proceedings.mlr.press/v306/braun26a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Precise Dynamics of Diagonal Linear Networks: A Unifying Analysis by Dynamical Mean-Field Theory",
+    "authors": "Sota Nishiyama, Masaaki Imaizumi",
+    "venue": "AISTATS 2026, PMLR 300, 856–864",
+    "url": "https://proceedings.mlr.press/v300/nishiyama26a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Moment-based adjustments of statistical inference in high-dimensional generalized linear models",
+    "authors": "Kazuma Sawaya, Yoshimasa Uematsu, Masaaki Imaizumi",
+    "venue": "Electronic Journal of Statistics, 20(2)",
+    "url": "https://doi.org/10.1214/26-EJS2579",
+    "kind": "Journal"
+  },
+  {
+    "year": 2026,
+    "title": "High-dimensional single-index models: link estimation and marginal inference",
+    "authors": "Kazuma Sawaya, Yoshimasa Uematsu, Masaaki Imaizumi",
+    "venue": "Information and Inference: A Journal of the IMA, 15(3), iaag032",
+    "url": "https://doi.org/10.1093/imaiai/iaag032",
+    "kind": "Journal"
+  },
+  {
+    "year": 2026,
+    "title": "Demystifying MaskGIT Sampler and Beyond: Adaptive Order Selection in Masked Diffusion",
+    "authors": "Satoshi Hayakawa, Yuhta Takida, Masaaki Imaizumi, Hiromi Wakaki, Yuki Mitsufuji",
+    "venue": "Transactions on Machine Learning Research",
+    "url": "https://openreview.net/forum?id=mKlW68i2Ig",
+    "kind": "Journal"
+  },
+  {
+    "year": 2026,
+    "title": "Why Mean Pooling Works: Quantifying Second-Order Collapse in Text Embeddings",
+    "authors": "Tomomasa Hara, Hiroto Kurita, Masaaki Imaizumi, Kentaro Inui, Sho Yokoi",
+    "venue": "ACL 2026 (Long Papers), 47180–47201",
+    "url": "https://aclanthology.org/2026.acl-long.2183/",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data",
+    "authors": "Guillaume Braun, Bruno Loureiro, Minh Ha Quang, Masaaki Imaizumi",
+    "venue": "ICLR 2026 (Oral)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9741242531c51c65aada05b5cb6d5c33-Abstract-Conference.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "SONA: Learning Conditional, Unconditional, and Matching-Aware Discriminator",
+    "authors": "Yuhta Takida, Satoshi Hayakawa, Takashi Shibuya, Masaaki Imaizumi, Naoki Murata, Bac Nguyen, Toshimitsu Uesaka, Chieh-Hsin Lai, Yuki Mitsufuji",
+    "venue": "ICLR 2026",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6ad5d39b10e37915d7dfda2893d8e924-Abstract-Conference.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Neuron Block Dynamics for XOR Classification with Zero-Margin",
+    "authors": "Guillaume Braun, Masaaki Imaizumi",
+    "venue": "AISTATS 2026, PMLR 300, 2386–2394",
+    "url": "https://proceedings.mlr.press/v300/braun26a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2026,
+    "title": "Benign overfitting in time-series linear models with over-parameterization",
+    "authors": "Shogo Nakakita, Masaaki Imaizumi",
+    "venue": "Bernoulli, 32(1)",
+    "url": "https://doi.org/10.3150/25-BEJ1877",
+    "kind": "Journal"
+  },
+  {
+    "year": 2026,
+    "title": "Masaaki Imaizumi's contribution to the Discussion of ‘Statistical exploration of the Manifold Hypothesis’ by Whiteley et al.",
+    "authors": "Masaaki Imaizumi",
+    "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology, 88(2), 391–392 (Discussion)",
+    "url": "https://doi.org/10.1093/jrsssb/qkag014",
+    "kind": "Journal"
+  },
+  {
+    "year": 2026,
+    "title": "Universality of estimators for high-dimensional linear models with block dependency",
+    "authors": "Toshiki Tsuda, Masaaki Imaizumi",
+    "venue": "Bernoulli, 32(3)",
+    "url": "https://doi.org/10.3150/25-BEJ1941",
+    "kind": "Journal"
+  },
+  {
+    "year": 2026,
+    "title": "High-Dimensional Limit of Stochastic Gradient Flow via Dynamical Mean-Field Theory",
+    "authors": "Sota Nishiyama, Masaaki Imaizumi",
+    "venue": "ICML 2026 Workshop on High-Dimensional Learning Dynamics (HiLD)",
+    "url": "https://openreview.net/forum?id=6s80Mq67kv",
+    "kind": "Workshop"
+  },
+  {
+    "year": 2026,
+    "title": "Dynamics of Nonlinear Feature Learning in Two-Layer GCNs on XOR-CSBM",
+    "authors": "Zen Inagaki, Guillaume Braun, Masaaki Imaizumi",
+    "venue": "ICML 2026 Workshop on High-Dimensional Learning Dynamics (HiLD)",
+    "url": "https://openreview.net/forum?id=Dnb2ku6ga2",
+    "kind": "Workshop"
+  },
+  {
+    "year": 2025,
+    "title": "Infinite-Width Limit of a Single Attention Layer: Analysis via Tensor Programs",
+    "authors": "Mana Sakai, Ryo Karakida, Masaaki Imaizumi",
+    "venue": "NeurIPS 2025",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/33201f38001dd381aba2c462051449ba-Abstract-Conference.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2025,
+    "title": "Optimal Dynamic Regret by Transformers for Non-Stationary Reinforcement Learning",
+    "authors": "Baiyuan Chen, Shinji Ito, Masaaki Imaizumi",
+    "venue": "NeurIPS 2025",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/25c592c5ae46736181075d3f3730709e-Abstract-Conference.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2025,
+    "title": "Effect of Random Learning Rate: Theoretical Analysis of SGD Dynamics in Non-Convex Optimization via Stationary Distribution",
+    "authors": "Naoki Yoshida, Shogo Nakakita, Masaaki Imaizumi",
+    "venue": "Transactions on Machine Learning Research",
+    "url": "https://openreview.net/forum?id=RPtKkNx9ZK",
+    "kind": "Journal"
+  },
+  {
+    "year": 2025,
+    "title": "Corrigendum to “Dimension-free bounds for sums of dependent matrices and operators with heavy-tailed distributions”",
+    "authors": "Shogo Nakakita, Pierre Alquier, Masaaki Imaizumi",
+    "venue": "Electronic Journal of Statistics, 19(2) (Corrigendum)",
+    "url": "https://doi.org/10.1214/25-EJS2412",
+    "kind": "Journal"
+  },
+  {
+    "year": 2025,
+    "title": "Wasserstein k-Centers Clustering for Distributional Data",
+    "authors": "Ryo Okano, Masaaki Imaizumi",
+    "venue": "Statistics and Computing, 35, 124",
+    "url": "https://doi.org/10.1007/s11222-025-10662-2",
+    "kind": "Journal"
+  },
+  {
+    "year": 2025,
+    "title": "Implications From the Analogous Relationship Between Evolutionary and Learning Processes",
+    "authors": "Jason Cheok Kuan Leong, Masaaki Imaizumi, Hideki Innan, Naoki Irie",
+    "venue": "BioEssays, 47(8), e70027",
+    "url": "https://doi.org/10.1002/bies.70027",
+    "kind": "Journal"
+  },
+  {
+    "year": 2025,
+    "title": "Landscape computations for the edge of chaos in nonlinear dynamical systems",
+    "authors": "Motoki Nakata, Masaaki Imaizumi",
+    "venue": "JSIAM Letters, 17, 65–68",
+    "url": "https://doi.org/10.14495/jsiaml.17.65",
+    "kind": "Journal"
+  },
+  {
+    "year": 2025,
+    "title": "Distillation of Discrete Diffusion through Dimensional Correlations",
+    "authors": "Satoshi Hayakawa, Yuhta Takida, Masaaki Imaizumi, Hiromi Wakaki, Yuki Mitsufuji",
+    "venue": "ICML 2025, PMLR 267, 22259–22297",
+    "url": "https://proceedings.mlr.press/v267/hayakawa25a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2025,
+    "title": "Encode-Decoder-based GAN for Estimating Counterfactual Outcomes under Sequential Selection Bias and Combinatorial Explosion",
+    "authors": "Yoshiyuki Norimatsu, Masaaki Imaizumi",
+    "venue": "CLeaR 2025, PMLR 275, 451–489",
+    "url": "https://proceedings.mlr.press/v275/norimatsu25a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2025,
+    "title": "Learning a Single Index Model from Anisotropic Data with Vanilla Stochastic Gradient Descent",
+    "authors": "Guillaume Braun, Minh Ha Quang, Masaaki Imaizumi",
+    "venue": "AISTATS 2025, PMLR 258, 1216–1224",
+    "url": "https://proceedings.mlr.press/v258/braun25a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2024,
+    "title": "Benign overfitting of non-sparse high-dimensional linear regression with correlated noise",
+    "authors": "Toshiki Tsuda, Masaaki Imaizumi",
+    "venue": "Electronic Journal of Statistics 18(2)",
+    "url": "https://doi.org/10.1214/24-EJS2297",
+    "kind": "Journal"
+  },
+  {
+    "year": 2024,
+    "title": "Distribution-on-distribution regression with Wasserstein metric: Multivariate Gaussian case",
+    "authors": "Ryo Okano, Masaaki Imaizumi",
+    "venue": "Journal of Multivariate Analysis 203, 105334",
+    "url": "https://doi.org/10.1016/j.jmva.2024.105334",
+    "kind": "Journal"
+  },
+  {
+    "year": 2024,
+    "title": "Augmented projection Wasserstein distances: Multi-dimensional projection with neural surface",
+    "authors": "Miyu Sugimoto, Ryo Okano, Masaaki Imaizumi",
+    "venue": "Journal of Statistical Planning and Inference 233, 106185",
+    "url": "https://doi.org/10.1016/j.jspi.2024.106185",
+    "kind": "Journal"
+  },
+  {
+    "year": 2024,
+    "title": "Effect of Weight Quantization on Learning Models by Typical Case Analysis",
+    "authors": "Shuhei Kashiwamura, Ayaka Sakata, Masaaki Imaizumi",
+    "venue": "IEEE International Symposium on Information Theory (ISIT) 2024, 357–362",
+    "url": "https://doi.org/10.1109/ISIT57864.2024.10619223",
+    "kind": "Conference"
+  },
+  {
+    "year": 2024,
+    "title": "Dimension-free bounds for sums of dependent matrices and operators with heavy-tailed distributions",
+    "authors": "Shogo Nakakita, Pierre Alquier, Masaaki Imaizumi",
+    "venue": "Electronic Journal of Statistics 18(1)",
+    "url": "https://doi.org/10.1214/24-EJS2224",
+    "kind": "Journal"
+  },
+  {
+    "year": 2024,
+    "title": "SAN: Inducing Metrizability of GAN with Discriminative Normalized Linear Layer",
+    "authors": "Yuhta Takida, Masaaki Imaizumi, Takashi Shibuya, Chieh-Hsin Lai, Toshimitsu Uesaka, Naoki Murata, Yuki Mitsufuji",
+    "venue": "ICLR 2024",
+    "url": "https://openreview.net/forum?id=eiF7TU1E8E",
+    "kind": "Conference"
+  },
+  {
+    "year": 2024,
+    "title": "Uniform confidence band for optimal transport map on one-dimensional data",
+    "authors": "Donlapark Ponnoprat, Ryo Okano, Masaaki Imaizumi",
+    "venue": "Electronic Journal of Statistics 18(1)",
+    "url": "https://doi.org/10.1214/23-EJS2211",
+    "kind": "Journal"
+  },
+  {
+    "year": 2024,
+    "title": "Minimax Analysis for Inverse Risk in Nonparametric Planer Invertible Regression",
+    "authors": "Akifumi Okuno, Masaaki Imaizumi",
+    "venue": "Electronic Journal of Statistics 18(1)",
+    "url": "https://doi.org/10.1214/23-EJS2202",
+    "kind": "Journal"
+  },
+  {
+    "year": 2024,
+    "title": "Fast Convergence on Perfect Classification for Functional Data",
+    "authors": "Tomoya Wakayama, Masaaki Imaizumi",
+    "venue": "Statistica Sinica 34(3), 1801–1819",
+    "url": "https://www3.stat.sinica.edu.tw/sstest/j34n3/J34N324/J34N324.html",
+    "kind": "Journal"
+  },
+  {
+    "year": 2024,
+    "title": "Inference for Projection-Based Wasserstein Distances on Finite Spaces",
+    "authors": "Ryo Okano, Masaaki Imaizumi",
+    "venue": "Statistica Sinica 34(2), 657–677",
+    "url": "https://www3.stat.sinica.edu.tw/statistica/J34N2/J34N207/J34N207.html",
+    "kind": "Journal"
+  },
+  {
+    "year": 2024,
+    "title": "Automatic Domain Adaptation by Transformers in In-Context Learning",
+    "authors": "Ryuichiro Hataya, Kota Matsui, Masaaki Imaizumi",
+    "venue": "ICML 2024 Workshop on In-Context Learning",
+    "url": "https://openreview.net/forum?id=XWRvcEaqan",
+    "kind": "Workshop"
+  },
+  {
+    "year": 2024,
+    "title": "Transformers as Stochastic Optimizers",
+    "authors": "Ryuichiro Hataya, Masaaki Imaizumi",
+    "venue": "ICML 2024 Workshop on In-Context Learning",
+    "url": "https://openreview.net/forum?id=4FRXFBSM2A",
+    "kind": "Workshop"
+  },
+  {
+    "year": 2023,
+    "title": "High-dimensional Contextual Bandit Problem without Sparsity",
+    "authors": "Junpei Komiyama, Masaaki Imaizumi",
+    "venue": "NeurIPS 2023",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/9b35a0a20d617dc68ae98a7a57df2f51-Abstract-Conference.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2023,
+    "title": "Instrumental variable regression via kernel maximum moment loss",
+    "authors": "Rui Zhang, Masaaki Imaizumi, Bernhard Schölkopf, Krikamol Muandet",
+    "venue": "Journal of Causal Inference 11(1)",
+    "url": "https://doi.org/10.1515/jci-2022-0073",
+    "kind": "Journal"
+  },
+  {
+    "year": 2023,
+    "title": "Unified Perspective on Probability Divergence via the Density-Ratio Likelihood: Bridging KL-Divergence and Integral Probability Metrics",
+    "authors": "Masahiro Kato, Masaaki Imaizumi, Kentaro Minami",
+    "venue": "AISTATS 2023, PMLR 206, 5271–5298",
+    "url": "https://proceedings.mlr.press/v206/kato23a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2023,
+    "title": "On Generalization Bounds for Deep Networks Based on Loss Surface Implicit Regularization",
+    "authors": "Masaaki Imaizumi, Johannes Schmidt-Hieber",
+    "venue": "IEEE Transactions on Information Theory 69(2), 1203–1223",
+    "url": "https://doi.org/10.1109/TIT.2022.3215088",
+    "kind": "Journal"
+  },
+  {
+    "year": 2023,
+    "title": "Fixed-Budget Hypothesis Best Arm Identification: On the Information Loss in Experimental Design",
+    "authors": "Masahiro Kato, Masaaki Imaizumi, Takuya Ishihara, Toru Kitagawa",
+    "venue": "ICML 2023 Workshop on New Frontiers in Learning, Control, and Dynamical Systems",
+    "url": "https://openreview.net/forum?id=YW759zSpKA",
+    "kind": "Workshop"
+  },
+  {
+    "year": 2023,
+    "title": "Asymptotically Optimal Fixed-Budget Best Arm Identification with Variance-Dependent Bounds",
+    "authors": "Masahiro Kato, Masaaki Imaizumi, Takuya Ishihara, Toru Kitagawa",
+    "venue": "ICML 2023 Workshop on Interactive Learning with Implicit Human Feedback",
+    "url": "https://interactive-learning-implicit-feedback.github.io/docs/camready_7.pdf",
+    "kind": "Workshop"
+  },
+  {
+    "year": 2022,
+    "title": "Advantage of Deep Neural Networks for Estimating Functions with Singularity on Hypersurfaces",
+    "authors": "Masaaki Imaizumi, Kenji Fukumizu",
+    "venue": "Journal of Machine Learning Research 23(111), 1–54",
+    "url": "https://jmlr.org/papers/v23/21-0542.html",
+    "kind": "Journal"
+  },
+  {
+    "year": 2022,
+    "title": "Hypothesis Test and Confidence Analysis With Wasserstein Distance on General Dimension",
+    "authors": "Masaaki Imaizumi, Hirofumi Ota, Takuo Hamaguchi",
+    "venue": "Neural Computation 34(6), 1448–1487",
+    "url": "https://doi.org/10.1162/neco_a_01501",
+    "kind": "Journal"
+  },
+  {
+    "year": 2022,
+    "title": "Learning Causal Models from Conditional Moment Restrictions by Importance Weighting",
+    "authors": "Masahiro Kato, Masaaki Imaizumi, Kenichiro McAlinn, Shota Yasui, Haruo Kakehi",
+    "venue": "ICLR 2022 (Spotlight)",
+    "url": "https://openreview.net/forum?id=7twQI5VnC8",
+    "kind": "Conference"
+  },
+  {
+    "year": 2021,
+    "title": "Fréchet Kernel for Trajectory Data Analysis",
+    "authors": "Koh Takeuchi, Masaaki Imaizumi, Shunsuke Kanda, Yasuo Tabei, Keisuke Fujii, Ken Yoda, Masakazu Ishihata, Takuya Maekawa",
+    "venue": "ACM SIGSPATIAL 2021, 221–224",
+    "url": "https://doi.org/10.1145/3474717.3483949",
+    "kind": "Conference"
+  },
+  {
+    "year": 2021,
+    "title": "Improved generalization bounds of group invariant / equivariant deep networks via quotient feature spaces",
+    "authors": "Akiyoshi Sannai, Masaaki Imaizumi, Makoto Kawano",
+    "venue": "UAI 2021, PMLR 161, 771–780",
+    "url": "https://proceedings.mlr.press/v161/sannai21a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2020,
+    "title": "Adaptive Approximation and Generalization of Deep Neural Network with Intrinsic Dimensionality",
+    "authors": "Ryumei Nakada, Masaaki Imaizumi",
+    "venue": "Journal of Machine Learning Research 21(174), 1–38",
+    "url": "https://jmlr.org/papers/v21/20-002.html",
+    "kind": "Journal"
+  },
+  {
+    "year": 2020,
+    "title": "On Random Subsampling of Gaussian Process Regression: A Graphon-Based Analysis",
+    "authors": "Kohei Hayashi, Masaaki Imaizumi, Yuichi Yoshida",
+    "venue": "AISTATS 2020, PMLR 108, 2055–2065",
+    "url": "https://proceedings.mlr.press/v108/hayashi20a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2019,
+    "title": "A Simple Method to Construct Confidence Bands in Functional Linear Regression",
+    "authors": "Masaaki Imaizumi, Kengo Kato",
+    "venue": "Statistica Sinica 29(4), 2055–2081",
+    "url": "https://doi.org/10.5705/ss.202017.0208",
+    "kind": "Journal"
+  },
+  {
+    "year": 2019,
+    "title": "Deep Neural Networks Learn Non-Smooth Functions Effectively",
+    "authors": "Masaaki Imaizumi, Kenji Fukumizu",
+    "venue": "AISTATS 2019, PMLR 89, 869–878",
+    "url": "https://proceedings.mlr.press/v89/imaizumi19a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2018,
+    "title": "PCA-based estimation for functional linear regression with functional responses",
+    "authors": "Masaaki Imaizumi, Kengo Kato",
+    "venue": "Journal of Multivariate Analysis 163, 15–36",
+    "url": "https://doi.org/10.1016/j.jmva.2017.10.001",
+    "kind": "Journal"
+  },
+  {
+    "year": 2018,
+    "title": "Statistically Efficient Estimation for Non-Smooth Probability Densities",
+    "authors": "Masaaki Imaizumi, Takanori Maehara, Yuichi Yoshida",
+    "venue": "AISTATS 2018, PMLR 84, 978–987 (Best Paper Award)",
+    "url": "https://proceedings.mlr.press/v84/imaizumi18a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2017,
+    "title": "On Tensor Train Rank Minimization: Statistical Efficiency and Scalable Algorithm",
+    "authors": "Masaaki Imaizumi, Takanori Maehara, Kohei Hayashi",
+    "venue": "NIPS 2017, Advances in Neural Information Processing Systems 30, 3930–3939",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/1b5230e3ea6d7123847ad55a1e06fffd-Abstract.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2017,
+    "title": "Tensor Decomposition with Smoothness",
+    "authors": "Masaaki Imaizumi, Kohei Hayashi",
+    "venue": "ICML 2017, PMLR 70, 1597–1606",
+    "url": "https://proceedings.mlr.press/v70/imaizumi17a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2017,
+    "title": "Factorized Asymptotic Bayesian Policy Search for POMDPs",
+    "authors": "Masaaki Imaizumi, Ryohei Fujimaki",
+    "venue": "IJCAI 2017, 4346–4352",
+    "url": "https://doi.org/10.24963/ijcai.2017/607",
+    "kind": "Conference"
+  },
+  {
+    "year": 2016,
+    "title": "Doubly Decomposing Nonparametric Tensor Regression",
+    "authors": "Masaaki Imaizumi, Kohei Hayashi",
+    "venue": "ICML 2016, PMLR 48, 727–736",
+    "url": "https://proceedings.mlr.press/v48/imaizumi16.html",
+    "kind": "Conference"
+  }
+]
