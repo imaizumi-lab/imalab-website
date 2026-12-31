@@ -24,6 +24,14 @@
     "kind": "Conference"
   },
   {
+    "year": 2027,
+    "title": "A model-agnostic scaling rule behind the critical inverse temperature in softmax self-attention",
+    "authors": "Tomohiro Hayase, Ryo Karakida",
+    "venue": "ICLR 2027 (accepted)",
+    "url": "https://arxiv.org/abs/2605.12697",
+    "kind": "Conference"
+  },
+  {
     "year": 2026,
     "title": "Minimax Optimal Estimation of Transport-Growth Pairs in Unbalanced Optimal Transport",
     "authors": "Donlapark Ponnoprat, Noboru Isobe, Masaaki Imaizumi",
