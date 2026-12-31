@@ -416,14 +416,6 @@
     "kind": "Conference"
   },
   {
-    "year": 2024,
-    "title": "Sketch-based semantic retrieval of medical images",
-    "authors": "Kazuma Kobayashi, Lin Gu, Ryuichiro Hataya, Takaaki Mizuno, Mototaka Miyake, Hirokazu Watanabe, Masamichi Takahashi, Yasuyuki Takamizawa, Yukihiro Yoshida, Satoshi Nakamura, Nobuji Kouno, Amina Bolatkan, Yusuke Kurose, Tatsuya Harada, Ryuji Hamamoto",
-    "venue": "Medical Image Analysis, 92, 103060",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1361841523003201",
-    "kind": "Journal"
-  },
-  {
     "year": 2023,
     "title": "High-dimensional Contextual Bandit Problem without Sparsity",
     "authors": "Junpei Komiyama, Masaaki Imaizumi",
