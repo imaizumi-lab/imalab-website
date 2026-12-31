@@ -370,6 +370,7 @@
   "alumni": [
     {
       "name": "Hanna Tseran",
+      "category": "former-faculty-researchers",
       "detail": {
         "ja": "〜2026年度理研特別研究員 → AI Research Scientist @ Becoming",
         "en": "RIKEN Special Postdoctoral Researcher (through FY2026) → AI Research Scientist @ Becoming"
@@ -378,6 +379,7 @@
     },
     {
       "name": "仲北祥悟",
+      "category": "former-faculty-researchers",
       "detail": {
         "ja": "〜2025年度特任講師 → 大阪大学基礎工学研究科 講師",
         "en": "Project Lecturer (through FY2025) → Lecturer, Graduate School of Engineering Science, Osaka University"
@@ -386,6 +388,7 @@
     },
     {
       "name": "若山智哉",
+      "category": "phd-graduates",
       "detail": {
         "ja": "2024年度博士 → 理化学研究所AIPセンター 特別研究員",
         "en": "PhD, FY2024 → Postdoctoral Researcher, RIKEN AIP"
@@ -394,6 +397,7 @@
     },
     {
       "name": "岡野遼",
+      "category": "phd-graduates",
       "detail": {
         "ja": "2024年度博士 → 一橋大学 特任研究員（学振PD）",
         "en": "PhD, FY2024 → Project Researcher (JSPS PD), Hitotsubashi University"
