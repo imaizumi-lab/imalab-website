@@ -192,6 +192,22 @@
     "kind": "Workshop"
   },
   {
+    "year": 2026,
+    "title": "Dimension-free uniform concentration bound for logistic regression",
+    "authors": "Shogo Nakakita",
+    "venue": "Bernoulli, 32(3), 1763–1787",
+    "url": "https://doi.org/10.3150/25-BEJ1931",
+    "kind": "Journal"
+  },
+  {
+    "year": 2026,
+    "title": "Non-asymptotic analysis of Langevin-type Monte Carlo algorithms",
+    "authors": "Shogo Nakakita",
+    "venue": "Advances in Applied Probability, 58(3), 918–955",
+    "url": "https://doi.org/10.1017/apr.2025.10042",
+    "kind": "Journal"
+  },
+  {
     "year": 2025,
     "title": "Infinite-Width Limit of a Single Attention Layer: Analysis via Tensor Programs",
     "authors": "Mana Sakai, Ryo Karakida, Masaaki Imaizumi",
@@ -270,6 +286,22 @@
     "venue": "AISTATS 2025, PMLR 258, 1216–1224",
     "url": "https://proceedings.mlr.press/v258/braun25a.html",
     "kind": "Conference"
+  },
+  {
+    "year": 2025,
+    "title": "Last Iterate Convergence in Monotone Mean Field Games",
+    "authors": "Noboru Isobe, Kenshi Abe, Kaito Ariu",
+    "venue": "NeurIPS 2025",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1a4936b6b5220755e35392db29a9f6d6-Abstract-Conference.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2025,
+    "title": "Parametric estimation of stochastic differential equations via online gradient descent",
+    "authors": "Shogo Nakakita",
+    "venue": "Japanese Journal of Statistics and Data Science, 8(1), 31–67",
+    "url": "https://doi.org/10.1007/s42081-024-00266-x",
+    "kind": "Journal"
   },
   {
     "year": 2024,
@@ -368,6 +400,22 @@
     "kind": "Workshop"
   },
   {
+    "year": 2024,
+    "title": "VEC-SBM: Optimal Community Detection with Vectorial Edges Covariates",
+    "authors": "Guillaume Braun, Masashi Sugiyama",
+    "venue": "AISTATS 2024, PMLR 238, 532–540",
+    "url": "https://proceedings.mlr.press/v238/braun24a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2024,
+    "title": "Sketch-based semantic retrieval of medical images",
+    "authors": "Kazuma Kobayashi, Lin Gu, Ryuichiro Hataya, Takaaki Mizuno, Mototaka Miyake, Hirokazu Watanabe, Masamichi Takahashi, Yasuyuki Takamizawa, Yukihiro Yoshida, Satoshi Nakamura, Nobuji Kouno, Amina Bolatkan, Yusuke Kurose, Tatsuya Harada, Ryuji Hamamoto",
+    "venue": "Medical Image Analysis, 92, 103060",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1361841523003201",
+    "kind": "Journal"
+  },
+  {
     "year": 2023,
     "title": "High-dimensional Contextual Bandit Problem without Sparsity",
     "authors": "Junpei Komiyama, Masaaki Imaizumi",
@@ -414,6 +462,14 @@
     "venue": "ICML 2023 Workshop on Interactive Learning with Implicit Human Feedback",
     "url": "https://interactive-learning-implicit-feedback.github.io/docs/camready_7.pdf",
     "kind": "Workshop"
+  },
+  {
+    "year": 2023,
+    "title": "Towards AI-Driven Radiology Education: A Self-supervised Segmentation-Based Framework for High-Precision Medical Image Editing",
+    "authors": "Kazuma Kobayashi, Lin Gu, Ryuichiro Hataya, Mototaka Miyake, Yasuyuki Takamizawa, Sono Ito, Hirokazu Watanabe, Yukihiro Yoshida, Hiroki Yoshimura, Tatsuya Harada, Ryuji Hamamoto",
+    "venue": "MICCAI 2023, LNCS 14221, 403–413",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-43895-0_38",
+    "kind": "Conference"
   },
   {
     "year": 2022,

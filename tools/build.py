@@ -17,7 +17,7 @@ NAV={
  'join':{'ja':'募集','en':'Join'},'contact':{'ja':'連絡先','en':'Contact'}}
 DES={
  'research':('今泉研究室の3つの研究領域と代表論文を紹介します。','Explore the Imaizumi Lab’s three research areas and selected papers.'),
- 'publications':('今泉允聡が著者に含まれる、採択済みまたは出版済みの英語論文を年別に掲載しています。','Accepted or published English-language papers authored or co-authored by Masaaki Imaizumi, listed by year.'),
+ 'publications':('今泉研究室の研究成果を中心に、採択済みまたは出版済みの英語論文を年別に掲載しています。','Accepted or published English-language papers, primarily from Imaizumi Lab research, listed by year.'),
  'people':('研究室で研究を進める教員・研究員、学生、学術職員。','The faculty, researchers, students, and academic staff of the laboratory.'),
  'log':('学位論文、メンバーの受賞歴、過去のニュースを掲載しています。','Theses, member awards, and archived lab news.'),
  'lecture':('担当講義、ガイダンス資料、過年度の案内。','Courses, guidance materials and teaching archives.'),
@@ -295,9 +295,7 @@ def publications(l):
     rows=''.join(f'''<section class="publication-year section-anchor" id="papers-{year}" data-pub-group="{year}" aria-labelledby="papers-{year}-heading">
       <h2 id="papers-{year}-heading">{year}</h2><div class="pub-list">{''.join(pub_card(x,l) for x in records)}</div>
       </section>''' for year,records in groups)
-    all_label=pick(l,'今泉允聡の研究業績ページ','Masaaki Imaizumi’s research page')
     return page_intro(l,p)+f'''<div class="wrap content publications-content">
-      <p class="publication-source">{ext('https://sites.google.com/view/mimaizumi/research',all_label)}</p>
       <div class="filter-wrap"><label for="pub-search">{pick(l,'論文検索','Search papers')}</label><input id="pub-search" type="search" data-pub-filter placeholder="{pick(l,'タイトル・著者・掲載先・年','Title, author, venue, year')}"><span class="count" data-count aria-live="polite"></span></div>
       <nav class="publication-jump" aria-label="{pick(l,'出版年へ移動','Jump to publication year')}">{jump}</nav>
       <div class="publication-years">{rows}</div>
