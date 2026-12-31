@@ -140,3 +140,15 @@ a{color:var(--blue-dark);text-decoration-thickness:1px;text-underline-offset:3px
  .research-area-intro{grid-template-columns:minmax(0,1fr);gap:13px}
  .research-illustration{max-width:580px}
 }
+
+
+/* The former roster is more compact than the current-member cards. */
+.former-people-group + .former-people-group{margin-top:16px}
+.former-people-group h3{font-size:1.07rem;margin:0 0 8px}
+.former-people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),17rem));gap:8px}
+.former-person{min-height:0;gap:8px;padding:8px 10px;border-radius:9px}
+.former-person .avatar{width:26px;height:26px;font-size:.77rem;border-radius:5px}
+.former-person h4{font-size:.91rem;line-height:1.35;margin:0 0 3px}
+.former-person h4 a{color:var(--ink);text-decoration:none}
+.former-person h4 a:hover{color:var(--blue-dark);text-decoration:underline}
+.former-person p{font-size:.8rem;line-height:1.4}
