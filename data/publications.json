@@ -16,14 +16,6 @@
     "kind": "Conference"
   },
   {
-    "year": 2027,
-    "title": "SHARE: Rectified Half-Space Preservation for Balancing Concept Erasure and Retention",
-    "authors": "Yuhta Takida, Naoki Murata, Takashi Shibuya, Masaaki Imaizumi, Chieh-Hsin Lai, Toshimitsu Uesaka, Yuki Mitsufuji",
-    "venue": "ICLR 2027 (accepted)",
-    "url": "https://openreview.net/forum?id=f3IuZ7rXVD",
-    "kind": "Conference"
-  },
-  {
     "year": 2026,
     "title": "Minimax Optimal Estimation of Transport-Growth Pairs in Unbalanced Optimal Transport",
     "authors": "Donlapark Ponnoprat, Noboru Isobe, Masaaki Imaizumi",
@@ -113,14 +105,6 @@
   },
   {
     "year": 2026,
-    "title": "Demystifying MaskGIT Sampler and Beyond: Adaptive Order Selection in Masked Diffusion",
-    "authors": "Satoshi Hayakawa, Yuhta Takida, Masaaki Imaizumi, Hiromi Wakaki, Yuki Mitsufuji",
-    "venue": "Transactions on Machine Learning Research",
-    "url": "https://openreview.net/forum?id=mKlW68i2Ig",
-    "kind": "Journal"
-  },
-  {
-    "year": 2026,
     "title": "Why Mean Pooling Works: Quantifying Second-Order Collapse in Text Embeddings",
     "authors": "Tomomasa Hara, Hiroto Kurita, Masaaki Imaizumi, Kentaro Inui, Sho Yokoi",
     "venue": "ACL 2026 (Long Papers), 47180–47201",
@@ -133,14 +117,6 @@
     "authors": "Guillaume Braun, Bruno Loureiro, Minh Ha Quang, Masaaki Imaizumi",
     "venue": "ICLR 2026 (Oral)",
     "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9741242531c51c65aada05b5cb6d5c33-Abstract-Conference.html",
-    "kind": "Conference"
-  },
-  {
-    "year": 2026,
-    "title": "SONA: Learning Conditional, Unconditional, and Matching-Aware Discriminator",
-    "authors": "Yuhta Takida, Satoshi Hayakawa, Takashi Shibuya, Masaaki Imaizumi, Naoki Murata, Bac Nguyen, Toshimitsu Uesaka, Chieh-Hsin Lai, Yuki Mitsufuji",
-    "venue": "ICLR 2026",
-    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6ad5d39b10e37915d7dfda2893d8e924-Abstract-Conference.html",
     "kind": "Conference"
   },
   {
@@ -192,6 +168,22 @@
     "kind": "Workshop"
   },
   {
+    "year": 2026,
+    "title": "Dimension-free uniform concentration bound for logistic regression",
+    "authors": "Shogo Nakakita",
+    "venue": "Bernoulli, 32(3), 1763–1787",
+    "url": "https://doi.org/10.3150/25-BEJ1931",
+    "kind": "Journal"
+  },
+  {
+    "year": 2026,
+    "title": "Non-asymptotic analysis of Langevin-type Monte Carlo algorithms",
+    "authors": "Shogo Nakakita",
+    "venue": "Advances in Applied Probability, 58(3), 918–955",
+    "url": "https://doi.org/10.1017/apr.2025.10042",
+    "kind": "Journal"
+  },
+  {
     "year": 2025,
     "title": "Infinite-Width Limit of a Single Attention Layer: Analysis via Tensor Programs",
     "authors": "Mana Sakai, Ryo Karakida, Masaaki Imaizumi",
@@ -233,43 +225,27 @@
   },
   {
     "year": 2025,
-    "title": "Implications From the Analogous Relationship Between Evolutionary and Learning Processes",
-    "authors": "Jason Cheok Kuan Leong, Masaaki Imaizumi, Hideki Innan, Naoki Irie",
-    "venue": "BioEssays, 47(8), e70027",
-    "url": "https://doi.org/10.1002/bies.70027",
-    "kind": "Journal"
-  },
-  {
-    "year": 2025,
-    "title": "Landscape computations for the edge of chaos in nonlinear dynamical systems",
-    "authors": "Motoki Nakata, Masaaki Imaizumi",
-    "venue": "JSIAM Letters, 17, 65–68",
-    "url": "https://doi.org/10.14495/jsiaml.17.65",
-    "kind": "Journal"
-  },
-  {
-    "year": 2025,
-    "title": "Distillation of Discrete Diffusion through Dimensional Correlations",
-    "authors": "Satoshi Hayakawa, Yuhta Takida, Masaaki Imaizumi, Hiromi Wakaki, Yuki Mitsufuji",
-    "venue": "ICML 2025, PMLR 267, 22259–22297",
-    "url": "https://proceedings.mlr.press/v267/hayakawa25a.html",
-    "kind": "Conference"
-  },
-  {
-    "year": 2025,
-    "title": "Encode-Decoder-based GAN for Estimating Counterfactual Outcomes under Sequential Selection Bias and Combinatorial Explosion",
-    "authors": "Yoshiyuki Norimatsu, Masaaki Imaizumi",
-    "venue": "CLeaR 2025, PMLR 275, 451–489",
-    "url": "https://proceedings.mlr.press/v275/norimatsu25a.html",
-    "kind": "Conference"
-  },
-  {
-    "year": 2025,
     "title": "Learning a Single Index Model from Anisotropic Data with Vanilla Stochastic Gradient Descent",
     "authors": "Guillaume Braun, Minh Ha Quang, Masaaki Imaizumi",
     "venue": "AISTATS 2025, PMLR 258, 1216–1224",
     "url": "https://proceedings.mlr.press/v258/braun25a.html",
     "kind": "Conference"
+  },
+  {
+    "year": 2025,
+    "title": "Last Iterate Convergence in Monotone Mean Field Games",
+    "authors": "Noboru Isobe, Kenshi Abe, Kaito Ariu",
+    "venue": "NeurIPS 2025",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1a4936b6b5220755e35392db29a9f6d6-Abstract-Conference.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2025,
+    "title": "Parametric estimation of stochastic differential equations via online gradient descent",
+    "authors": "Shogo Nakakita",
+    "venue": "Japanese Journal of Statistics and Data Science, 8(1), 31–67",
+    "url": "https://doi.org/10.1007/s42081-024-00266-x",
+    "kind": "Journal"
   },
   {
     "year": 2024,
@@ -297,27 +273,11 @@
   },
   {
     "year": 2024,
-    "title": "Effect of Weight Quantization on Learning Models by Typical Case Analysis",
-    "authors": "Shuhei Kashiwamura, Ayaka Sakata, Masaaki Imaizumi",
-    "venue": "IEEE International Symposium on Information Theory (ISIT) 2024, 357–362",
-    "url": "https://doi.org/10.1109/ISIT57864.2024.10619223",
-    "kind": "Conference"
-  },
-  {
-    "year": 2024,
     "title": "Dimension-free bounds for sums of dependent matrices and operators with heavy-tailed distributions",
     "authors": "Shogo Nakakita, Pierre Alquier, Masaaki Imaizumi",
     "venue": "Electronic Journal of Statistics 18(1)",
     "url": "https://doi.org/10.1214/24-EJS2224",
     "kind": "Journal"
-  },
-  {
-    "year": 2024,
-    "title": "SAN: Inducing Metrizability of GAN with Discriminative Normalized Linear Layer",
-    "authors": "Yuhta Takida, Masaaki Imaizumi, Takashi Shibuya, Chieh-Hsin Lai, Toshimitsu Uesaka, Naoki Murata, Yuki Mitsufuji",
-    "venue": "ICLR 2024",
-    "url": "https://openreview.net/forum?id=eiF7TU1E8E",
-    "kind": "Conference"
   },
   {
     "year": 2024,
@@ -368,6 +328,22 @@
     "kind": "Workshop"
   },
   {
+    "year": 2024,
+    "title": "VEC-SBM: Optimal Community Detection with Vectorial Edges Covariates",
+    "authors": "Guillaume Braun, Masashi Sugiyama",
+    "venue": "AISTATS 2024, PMLR 238, 532–540",
+    "url": "https://proceedings.mlr.press/v238/braun24a.html",
+    "kind": "Conference"
+  },
+  {
+    "year": 2024,
+    "title": "Sketch-based semantic retrieval of medical images",
+    "authors": "Kazuma Kobayashi, Lin Gu, Ryuichiro Hataya, Takaaki Mizuno, Mototaka Miyake, Hirokazu Watanabe, Masamichi Takahashi, Yasuyuki Takamizawa, Yukihiro Yoshida, Satoshi Nakamura, Nobuji Kouno, Amina Bolatkan, Yusuke Kurose, Tatsuya Harada, Ryuji Hamamoto",
+    "venue": "Medical Image Analysis, 92, 103060",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1361841523003201",
+    "kind": "Journal"
+  },
+  {
     "year": 2023,
     "title": "High-dimensional Contextual Bandit Problem without Sparsity",
     "authors": "Junpei Komiyama, Masaaki Imaizumi",
@@ -416,6 +392,14 @@
     "kind": "Workshop"
   },
   {
+    "year": 2023,
+    "title": "Towards AI-Driven Radiology Education: A Self-supervised Segmentation-Based Framework for High-Precision Medical Image Editing",
+    "authors": "Kazuma Kobayashi, Lin Gu, Ryuichiro Hataya, Mototaka Miyake, Yasuyuki Takamizawa, Sono Ito, Hirokazu Watanabe, Yukihiro Yoshida, Hiroki Yoshimura, Tatsuya Harada, Ryuji Hamamoto",
+    "venue": "MICCAI 2023, LNCS 14221, 403–413",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-43895-0_38",
+    "kind": "Conference"
+  },
+  {
     "year": 2022,
     "title": "Advantage of Deep Neural Networks for Estimating Functions with Singularity on Hypersurfaces",
     "authors": "Masaaki Imaizumi, Kenji Fukumizu",
@@ -462,77 +446,5 @@
     "venue": "Journal of Machine Learning Research 21(174), 1–38",
     "url": "https://jmlr.org/papers/v21/20-002.html",
     "kind": "Journal"
-  },
-  {
-    "year": 2020,
-    "title": "On Random Subsampling of Gaussian Process Regression: A Graphon-Based Analysis",
-    "authors": "Kohei Hayashi, Masaaki Imaizumi, Yuichi Yoshida",
-    "venue": "AISTATS 2020, PMLR 108, 2055–2065",
-    "url": "https://proceedings.mlr.press/v108/hayashi20a.html",
-    "kind": "Conference"
-  },
-  {
-    "year": 2019,
-    "title": "A Simple Method to Construct Confidence Bands in Functional Linear Regression",
-    "authors": "Masaaki Imaizumi, Kengo Kato",
-    "venue": "Statistica Sinica 29(4), 2055–2081",
-    "url": "https://doi.org/10.5705/ss.202017.0208",
-    "kind": "Journal"
-  },
-  {
-    "year": 2019,
-    "title": "Deep Neural Networks Learn Non-Smooth Functions Effectively",
-    "authors": "Masaaki Imaizumi, Kenji Fukumizu",
-    "venue": "AISTATS 2019, PMLR 89, 869–878",
-    "url": "https://proceedings.mlr.press/v89/imaizumi19a.html",
-    "kind": "Conference"
-  },
-  {
-    "year": 2018,
-    "title": "PCA-based estimation for functional linear regression with functional responses",
-    "authors": "Masaaki Imaizumi, Kengo Kato",
-    "venue": "Journal of Multivariate Analysis 163, 15–36",
-    "url": "https://doi.org/10.1016/j.jmva.2017.10.001",
-    "kind": "Journal"
-  },
-  {
-    "year": 2018,
-    "title": "Statistically Efficient Estimation for Non-Smooth Probability Densities",
-    "authors": "Masaaki Imaizumi, Takanori Maehara, Yuichi Yoshida",
-    "venue": "AISTATS 2018, PMLR 84, 978–987 (Best Paper Award)",
-    "url": "https://proceedings.mlr.press/v84/imaizumi18a.html",
-    "kind": "Conference"
-  },
-  {
-    "year": 2017,
-    "title": "On Tensor Train Rank Minimization: Statistical Efficiency and Scalable Algorithm",
-    "authors": "Masaaki Imaizumi, Takanori Maehara, Kohei Hayashi",
-    "venue": "NIPS 2017, Advances in Neural Information Processing Systems 30, 3930–3939",
-    "url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/1b5230e3ea6d7123847ad55a1e06fffd-Abstract.html",
-    "kind": "Conference"
-  },
-  {
-    "year": 2017,
-    "title": "Tensor Decomposition with Smoothness",
-    "authors": "Masaaki Imaizumi, Kohei Hayashi",
-    "venue": "ICML 2017, PMLR 70, 1597–1606",
-    "url": "https://proceedings.mlr.press/v70/imaizumi17a.html",
-    "kind": "Conference"
-  },
-  {
-    "year": 2017,
-    "title": "Factorized Asymptotic Bayesian Policy Search for POMDPs",
-    "authors": "Masaaki Imaizumi, Ryohei Fujimaki",
-    "venue": "IJCAI 2017, 4346–4352",
-    "url": "https://doi.org/10.24963/ijcai.2017/607",
-    "kind": "Conference"
-  },
-  {
-    "year": 2016,
-    "title": "Doubly Decomposing Nonparametric Tensor Regression",
-    "authors": "Masaaki Imaizumi, Kohei Hayashi",
-    "venue": "ICML 2016, PMLR 48, 727–736",
-    "url": "https://proceedings.mlr.press/v48/imaizumi16.html",
-    "kind": "Conference"
   }
 ]
