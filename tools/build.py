@@ -266,13 +266,25 @@ def person(x,l):
 def alumnus(x,l):
     name=x['name']
     nameblock=ext(x['url'],name) if x.get('url') else e(name)
-    return f'<article class="person"><div class="avatar" aria-hidden="true">{e(name[:1])}</div><div><h3>{nameblock}</h3><p>{t(x["detail"],l)}</p></div></article>'
+    return f'<article class="person former-person"><div class="avatar" aria-hidden="true">{e(name[:1])}</div><div><h4>{nameblock}</h4><p>{t(x["detail"],l)}</p></div></article>'
+
+def former_people(l):
+    categories=(
+        ('phd-graduates','博士課程修了生','PhD Graduates'),
+        ('former-faculty-researchers','元教員・研究員','Former Faculty and Researchers'),
+    )
+    sections=[]
+    for key,ja,en in categories:
+        cards=''.join(alumnus(x,l) for x in ACT['alumni'] if x['category']==key)
+        sections.append(f'<section class="former-people-group"><h3>{pick(l,ja,en)}</h3><div class="former-people-grid">{cards}</div></section>')
+    return f'<section class="people-group former-members"><h2>{pick(l,"旧メンバー","Former Members")}</h2>{"".join(sections)}</section>'
+
 def people(l):
     p='people'
     groups=''.join(f'<section class="people-group"><h2>{t(g["group"],l)}</h2><div class="people-grid">'+''.join(person(x,l) for x in g['members'])+'</div></section>' for g in LAB['people'])
-    alumni=''.join(alumnus(x,l) for x in ACT['alumni'])
     note=pick(l,'所属・役職は現サイトに掲載されていた情報です。','Affiliations and roles are as listed in the original lab website. Japanese name spellings are retained.')
-    return page_intro(l,p)+f'<div class="wrap content"><p class="notice">{note}</p>{groups}<section class="people-group"><h2>{pick(l,"アラムナイ（博士・研究員・教員）","Alumni · PhD, researchers and faculty")}</h2><div class="people-grid">{alumni}</div></section></div>'
+    return page_intro(l,p)+f'<div class="wrap content"><p class="notice">{note}</p>{groups}{former_people(l)}</div>'
+
 def pub_card(x,l):
     link=ext(x.get('url'),x['title'])
     return f'<article class="pub-card" data-pub-item><h3>{link}</h3><p>{e(x["authors"])}</p><div class="pub-meta">{e(x["venue"])}</div></article>'
