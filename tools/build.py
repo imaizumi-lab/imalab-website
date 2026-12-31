@@ -13,13 +13,13 @@ PAGES=('','research','publications','people','log','lecture','join','contact')
 NAV={
  '':{'ja':'ホーム','en':'Home'},'research':{'ja':'研究','en':'Research'},
  'publications':{'ja':'論文','en':'Publications'},'people':{'ja':'メンバー','en':'People'},
- 'log':{'ja':'活動・成果','en':'Activity'},'lecture':{'ja':'講義','en':'Teaching'},
+ 'log':{'ja':'活動','en':'Activity'},'lecture':{'ja':'講義','en':'Teaching'},
  'join':{'ja':'募集','en':'Join'},'contact':{'ja':'連絡先','en':'Contact'}}
 DES={
  'research':('今泉研究室の3つの研究領域と代表論文を紹介します。','Explore the Imaizumi Lab’s three research areas and selected papers.'),
  'publications':('今泉允聡が著者に含まれる、採択済みまたは出版済みの英語論文を年別に掲載しています。','Accepted or published English-language papers authored or co-authored by Masaaki Imaizumi, listed by year.'),
  'people':('研究室で研究を進める教員・研究員、学生、学術職員。','The faculty, researchers, students, and academic staff of the laboratory.'),
- 'log':('研究の成果、学位論文、メンバーの受賞歴と過去のニュース。','Theses, awards, alumni and an archive of lab news.'),
+ 'log':('学位論文、メンバーの受賞歴、過去のニュースを掲載しています。','Theses, member awards, and archived lab news.'),
  'lecture':('担当講義、ガイダンス資料、過年度の案内。','Courses, guidance materials and teaching archives.'),
  'join':('統計学・機械学習の理論と方法に関心のある方へ。','For prospective students and researchers interested in statistics and machine learning.'),
  'contact':('お問い合わせ、アクセス、関連機関へのリンク。','Contact details, campus access and related institutions.')}
@@ -327,10 +327,8 @@ def activity(l):
     for year,rows in sorted(archived.items(),reverse=True):
         body=''.join(f'<div class="news-item"><time datetime="{e(x["date"])}">{e(x["date"])}</time><span>{ext(x.get("url"),txt(x["title"],l))}</span></div>' for x in rows)
         news.append(details(year,body))
-    alumni=''.join(f'<div class="record"><strong>{e(x["name"])}</strong><p>{t(x["detail"],l)}</p></div>' for x in ACT['alumni'])
     return page_intro(l,p)+f'''<div class="wrap content"><section class="section-block"><h2>{pick(l,'学位論文','Theses')}</h2><p class="notice">{pick(l,'年度別に掲載しています。','Original thesis titles are retained in Japanese.')}</p><div class="stack">{''.join(theses)}</div></section>
     <section class="section-block"><h2>{pick(l,'学生・メンバー受賞歴','Awards')}</h2><div class="stack">{''.join(awards)}</div></section>
-    <section class="section-block"><h2>{pick(l,'アラムナイ','Alumni')}</h2><div class="panel">{alumni}</div></section>
     <section class="section-block"><h2>{pick(l,'過去の新着情報','News archive')}</h2><p class="notice">{pick(l,'2022年3月までに旧サイトに掲載されたニュース。新着情報はXもご確認ください。','News posted on the previous site through March 2022. See X for further updates.')} {' · '.join(url_label(x,l) for x in LAB['social'])}</p><div class="stack">{''.join(news)}</div></section></div>'''
 def lecture(l):
     p='lecture'; groups=[]
