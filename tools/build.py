@@ -17,7 +17,7 @@ NAV={
  'join':{'ja':'募集','en':'Join'},'contact':{'ja':'連絡先','en':'Contact'}}
 DES={
  'research':('今泉研究室の3つの研究領域と代表論文を紹介します。','Explore the Imaizumi Lab’s three research areas and selected papers.'),
- 'publications':('今泉研究室での研究活動から生まれた、採択・出版済みの英語論文を年別に掲載しています。','English-language papers accepted or published as part of the Imaizumi Lab’s research, listed by year.'),
+ 'publications':('今泉研究室の研究成果を中心に、採択済みまたは出版済みの英語論文を年別に掲載しています。','Accepted or published English-language papers, primarily from Imaizumi Lab research, listed by year.'),
  'people':('研究室で研究を進める教員・研究員、学生、学術職員。','The faculty, researchers, students, and academic staff of the laboratory.'),
  'log':('学位論文、メンバーの受賞歴、過去のニュースを掲載しています。','Theses, member awards, and archived lab news.'),
  'lecture':('担当講義、ガイダンス資料、過年度の案内。','Courses, guidance materials and teaching archives.'),
