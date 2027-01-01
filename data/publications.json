@@ -185,22 +185,6 @@
   },
   {
     "year": 2026,
-    "title": "High-Dimensional Limit of Stochastic Gradient Flow via Dynamical Mean-Field Theory",
-    "authors": "Sota Nishiyama, Masaaki Imaizumi",
-    "venue": "ICML 2026 Workshop on High-Dimensional Learning Dynamics (HiLD)",
-    "url": "https://openreview.net/forum?id=6s80Mq67kv",
-    "kind": "Workshop"
-  },
-  {
-    "year": 2026,
-    "title": "Dynamics of Nonlinear Feature Learning in Two-Layer GCNs on XOR-CSBM",
-    "authors": "Zen Inagaki, Guillaume Braun, Masaaki Imaizumi",
-    "venue": "ICML 2026 Workshop on High-Dimensional Learning Dynamics (HiLD)",
-    "url": "https://openreview.net/forum?id=Dnb2ku6ga2",
-    "kind": "Workshop"
-  },
-  {
-    "year": 2026,
     "title": "Dimension-free uniform concentration bound for logistic regression",
     "authors": "Shogo Nakakita",
     "venue": "Bernoulli, 32(3), 1763–1787",
@@ -393,22 +377,6 @@
   },
   {
     "year": 2024,
-    "title": "Automatic Domain Adaptation by Transformers in In-Context Learning",
-    "authors": "Ryuichiro Hataya, Kota Matsui, Masaaki Imaizumi",
-    "venue": "ICML 2024 Workshop on In-Context Learning",
-    "url": "https://openreview.net/forum?id=XWRvcEaqan",
-    "kind": "Workshop"
-  },
-  {
-    "year": 2024,
-    "title": "Transformers as Stochastic Optimizers",
-    "authors": "Ryuichiro Hataya, Masaaki Imaizumi",
-    "venue": "ICML 2024 Workshop on In-Context Learning",
-    "url": "https://openreview.net/forum?id=4FRXFBSM2A",
-    "kind": "Workshop"
-  },
-  {
-    "year": 2024,
     "title": "VEC-SBM: Optimal Community Detection with Vectorial Edges Covariates",
     "authors": "Guillaume Braun, Masashi Sugiyama",
     "venue": "AISTATS 2024, PMLR 238, 532–540",
@@ -446,22 +414,6 @@
     "venue": "IEEE Transactions on Information Theory 69(2), 1203–1223",
     "url": "https://doi.org/10.1109/TIT.2022.3215088",
     "kind": "Journal"
-  },
-  {
-    "year": 2023,
-    "title": "Fixed-Budget Hypothesis Best Arm Identification: On the Information Loss in Experimental Design",
-    "authors": "Masahiro Kato, Masaaki Imaizumi, Takuya Ishihara, Toru Kitagawa",
-    "venue": "ICML 2023 Workshop on New Frontiers in Learning, Control, and Dynamical Systems",
-    "url": "https://openreview.net/forum?id=YW759zSpKA",
-    "kind": "Workshop"
-  },
-  {
-    "year": 2023,
-    "title": "Asymptotically Optimal Fixed-Budget Best Arm Identification with Variance-Dependent Bounds",
-    "authors": "Masahiro Kato, Masaaki Imaizumi, Takuya Ishihara, Toru Kitagawa",
-    "venue": "ICML 2023 Workshop on Interactive Learning with Implicit Human Feedback",
-    "url": "https://interactive-learning-implicit-feedback.github.io/docs/camready_7.pdf",
-    "kind": "Workshop"
   },
   {
     "year": 2022,
