@@ -266,7 +266,10 @@ def person(x,l):
 def alumnus(x,l):
     name=x['name']
     nameblock=ext(x['url'],name) if x.get('url') else e(name)
-    return f'<article class="person former-person"><div class="avatar" aria-hidden="true">{e(name[:1])}</div><div><h4>{nameblock}</h4><p>{t(x["detail"],l)}</p></div></article>'
+    detail=txt(x['detail'],l)
+    previous,arrow,next_role=detail.partition(' → ')
+    bio=f'{e(previous)}<br>→ {e(next_role)}' if arrow else e(detail)
+    return f'<article class="person former-person"><div class="avatar" aria-hidden="true">{e(name[:1])}</div><div><h4>{nameblock}</h4><p>{bio}</p></div></article>'
 
 def former_people(l):
     categories=(
