@@ -464,14 +464,6 @@
     "kind": "Workshop"
   },
   {
-    "year": 2023,
-    "title": "Towards AI-Driven Radiology Education: A Self-supervised Segmentation-Based Framework for High-Precision Medical Image Editing",
-    "authors": "Kazuma Kobayashi, Lin Gu, Ryuichiro Hataya, Mototaka Miyake, Yasuyuki Takamizawa, Sono Ito, Hirokazu Watanabe, Yukihiro Yoshida, Hiroki Yoshimura, Tatsuya Harada, Ryuji Hamamoto",
-    "venue": "MICCAI 2023, LNCS 14221, 403–413",
-    "url": "https://link.springer.com/chapter/10.1007/978-3-031-43895-0_38",
-    "kind": "Conference"
-  },
-  {
     "year": 2022,
     "title": "Advantage of Deep Neural Networks for Estimating Functions with Singularity on Hypersurfaces",
     "authors": "Masaaki Imaizumi, Kenji Fukumizu",
